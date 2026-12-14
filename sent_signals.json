@@ -5,8 +5,8 @@
    "last_candle_open_ms": 1797120000000
   },
   "1h": {
-   "completed_at": "2026-12-14T01:10:02.993326+00:00",
-   "last_candle_open_ms": 1797206400000
+   "completed_at": "2026-12-14T15:42:54.335816+00:00",
+   "last_candle_open_ms": 1797256800000
   },
   "4h": {
    "completed_at": "2026-12-14T15:32:19.034512+00:00",
@@ -50,8 +50,14 @@
   "PO3|MEXC|STRK_USDT|1d|SELL|1796428800000": {
    "sent_at": "2026-12-06T01:38:24.873915+00:00"
   },
+  "PO3|MEXC|TAO_USDT|1h|SELL|1797253200000": {
+   "sent_at": "2026-12-14T15:42:49.265668+00:00"
+  },
   "PO3|MEXC|TRUMPOFFICIAL_USDT|1h|SELL|1796313600000": {
    "sent_at": "2026-12-03T18:27:03.779834+00:00"
+  },
+  "PO3|MEXC|TRUMPOFFICIAL_USDT|1h|SELL|1797238800000": {
+   "sent_at": "2026-12-14T15:42:28.183764+00:00"
   },
   "PO3|MEXC|TRUMPOFFICIAL_USDT|4h|SELL|1797235200000": {
    "sent_at": "2026-12-14T15:32:07.868472+00:00"
