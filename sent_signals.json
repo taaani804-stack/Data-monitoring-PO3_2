@@ -9,8 +9,8 @@
    "last_candle_open_ms": 1797526800000
   },
   "4h": {
-   "completed_at": "2026-12-17T18:20:50.196363+00:00",
-   "last_candle_open_ms": 1797508800000
+   "completed_at": "2026-12-17T22:45:09.273671+00:00",
+   "last_candle_open_ms": 1797523200000
   }
  },
  "sent": {
@@ -34,6 +34,9 @@
   },
   "PO3|MEXC|FILECOIN_USDT|1h|SELL|1797501600000": {
    "sent_at": "2026-12-17T13:03:28.980383+00:00"
+  },
+  "PO3|MEXC|FILECOIN_USDT|4h|SELL|1797523200000": {
+   "sent_at": "2026-12-17T22:45:09.270833+00:00"
   },
   "PO3|MEXC|HYPE_USDT|1h|SELL|1797141600000": {
    "sent_at": "2026-12-13T09:24:57.930844+00:00"
