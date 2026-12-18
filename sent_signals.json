@@ -9,8 +9,8 @@
    "last_candle_open_ms": 1797580800000
   },
   "4h": {
-   "completed_at": "2026-12-18T09:26:26.350101+00:00",
-   "last_candle_open_ms": 1797566400000
+   "completed_at": "2026-12-18T16:12:32.575412+00:00",
+   "last_candle_open_ms": 1797595200000
   }
  },
  "sent": {
@@ -55,6 +55,9 @@
   },
   "PO3|MEXC|PUMPFUN_USDT|1h|SELL|1797469200000": {
    "sent_at": "2026-12-17T06:01:30.182433+00:00"
+  },
+  "PO3|MEXC|PUMPFUN_USDT|4h|SELL|1797595200000": {
+   "sent_at": "2026-12-18T16:12:30.566867+00:00"
   },
   "PO3|MEXC|QNT_USDT|1h|SELL|1796587200000": {
    "sent_at": "2026-12-07T02:10:46.974011+00:00"
