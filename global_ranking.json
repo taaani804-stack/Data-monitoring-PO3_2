@@ -6,7 +6,7 @@
    "markets": 34,
    "rank": 1,
    "symbol": "BTC",
-   "volume_usd": 74153860253.9137
+   "volume_usd": 64270442570.730675
   },
   {
    "crypto_id": 1027,
@@ -14,839 +14,839 @@
    "markets": 44,
    "rank": 2,
    "symbol": "ETH",
-   "volume_usd": 53921770146.33735
-  },
-  {
-   "crypto_id": 39121,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 3,
-   "symbol": "MAGMA",
-   "volume_usd": 23588979740.218727
+   "volume_usd": 54005521213.350105
   },
   {
    "crypto_id": 1437,
    "exchanges": 20,
    "markets": 25,
-   "rank": 4,
+   "rank": 3,
    "symbol": "ZEC",
-   "volume_usd": 16024638194.95241
+   "volume_usd": 12373854396.765686
   },
   {
    "crypto_id": 5426,
    "exchanges": 22,
    "markets": 38,
-   "rank": 5,
+   "rank": 4,
    "symbol": "SOL",
-   "volume_usd": 14162488493.565454
+   "volume_usd": 11188107030.654852
   },
   {
-   "crypto_id": 39964,
-   "exchanges": 25,
-   "markets": 27,
-   "rank": 6,
-   "symbol": "SOXL",
-   "volume_usd": 8633181536.662167
-  },
-  {
-   "crypto_id": 42868,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 7,
-   "symbol": "ANT",
-   "volume_usd": 6557538232.263439
+   "crypto_id": 39121,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 5,
+   "symbol": "MAGMA",
+   "volume_usd": 9053965389.993761
   },
   {
    "crypto_id": 32196,
    "exchanges": 26,
    "markets": 35,
-   "rank": 8,
+   "rank": 6,
    "symbol": "HYPE",
-   "volume_usd": 4010054330.180928
-  },
-  {
-   "crypto_id": 39507,
-   "exchanges": 24,
-   "markets": 26,
-   "rank": 9,
-   "symbol": "SNDK",
-   "volume_usd": 3290903573.3055997
+   "volume_usd": 3950797709.921442
   },
   {
    "crypto_id": 52,
    "exchanges": 24,
    "markets": 39,
-   "rank": 10,
+   "rank": 7,
    "symbol": "XRP",
-   "volume_usd": 3182280270.207841
-  },
-  {
-   "crypto_id": 37003,
-   "exchanges": 1,
-   "markets": 2,
-   "rank": 11,
-   "symbol": "MSTRX",
-   "volume_usd": 2529305406.8429894
-  },
-  {
-   "crypto_id": 40862,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 12,
-   "symbol": "SOXS",
-   "volume_usd": 2086836398.0588288
-  },
-  {
-   "crypto_id": 39469,
-   "exchanges": 22,
-   "markets": 23,
-   "rank": 13,
-   "symbol": "MU",
-   "volume_usd": 2023749104.5265307
-  },
-  {
-   "crypto_id": 38153,
-   "exchanges": 22,
-   "markets": 26,
-   "rank": 14,
-   "symbol": "NVDA",
-   "volume_usd": 1991003261.15575
-  },
-  {
-   "crypto_id": 6535,
-   "exchanges": 22,
-   "markets": 29,
-   "rank": 15,
-   "symbol": "NEAR",
-   "volume_usd": 1924661871.9050927
+   "volume_usd": 3317822658.0546765
   },
   {
    "crypto_id": 39487,
    "exchanges": 21,
    "markets": 22,
-   "rank": 16,
+   "rank": 8,
    "symbol": "CL",
-   "volume_usd": 1884726478.6269133
+   "volume_usd": 2705108447.901873
   },
   {
-   "crypto_id": 22691,
-   "exchanges": 23,
-   "markets": 25,
-   "rank": 17,
-   "symbol": "STRK",
-   "volume_usd": 1808239328.2534559
-  },
-  {
-   "crypto_id": 37057,
-   "exchanges": 2,
-   "markets": 4,
-   "rank": 18,
-   "symbol": "QQQX",
-   "volume_usd": 1733631317.568801
-  },
-  {
-   "crypto_id": 33543,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 19,
-   "symbol": "LUNA",
-   "volume_usd": 1591871762.9679375
-  },
-  {
-   "crypto_id": 74,
+   "crypto_id": 6535,
    "exchanges": 22,
-   "markets": 35,
-   "rank": 20,
-   "symbol": "DOGE",
-   "volume_usd": 1400376805.6521728
+   "markets": 29,
+   "rank": 9,
+   "symbol": "NEAR",
+   "volume_usd": 2479329773.5341215
+  },
+  {
+   "crypto_id": 39964,
+   "exchanges": 25,
+   "markets": 27,
+   "rank": 10,
+   "symbol": "SOXL",
+   "volume_usd": 2037485684.0094123
   },
   {
    "crypto_id": 39804,
    "exchanges": 19,
    "markets": 19,
-   "rank": 21,
+   "rank": 11,
    "symbol": "BZ",
-   "volume_usd": 1344789117.124296
+   "volume_usd": 1731909815.7693126
   },
   {
-   "crypto_id": 39501,
-   "exchanges": 24,
-   "markets": 29,
-   "rank": 22,
-   "symbol": "SPCX",
-   "volume_usd": 1294156432.742204
+   "crypto_id": 74,
+   "exchanges": 22,
+   "markets": 35,
+   "rank": 12,
+   "symbol": "DOGE",
+   "volume_usd": 1647304479.4756894
   },
   {
-   "crypto_id": 36133,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 23,
-   "symbol": "HOME",
-   "volume_usd": 1288209313.5259244
+   "crypto_id": 33543,
+   "exchanges": 1,
+   "markets": 1,
+   "rank": 13,
+   "symbol": "LUNA",
+   "volume_usd": 1592094327.0604382
   },
   {
-   "crypto_id": 39473,
+   "crypto_id": 22691,
+   "exchanges": 23,
+   "markets": 25,
+   "rank": 14,
+   "symbol": "STRK",
+   "volume_usd": 1419696879.8885772
+  },
+  {
+   "crypto_id": 37057,
+   "exchanges": 2,
+   "markets": 4,
+   "rank": 15,
+   "symbol": "QQQX",
+   "volume_usd": 1410078461.876879
+  },
+  {
+   "crypto_id": 37003,
+   "exchanges": 1,
+   "markets": 2,
+   "rank": 16,
+   "symbol": "MSTRX",
+   "volume_usd": 1407973406.1088898
+  },
+  {
+   "crypto_id": 42868,
    "exchanges": 22,
    "markets": 22,
-   "rank": 24,
-   "symbol": "MSTR",
-   "volume_usd": 1176047574.6650045
-  },
-  {
-   "crypto_id": 39517,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 25,
-   "symbol": "QQQ",
-   "volume_usd": 1125562333.8724089
+   "rank": 17,
+   "symbol": "ANT",
+   "volume_usd": 1217141160.306558
   },
   {
    "crypto_id": 2010,
    "exchanges": 23,
    "markets": 38,
-   "rank": 26,
+   "rank": 18,
    "symbol": "ADA",
-   "volume_usd": 1091152425.2573016
+   "volume_usd": 1151008061.7288454
   },
   {
    "crypto_id": 1839,
    "exchanges": 20,
    "markets": 25,
-   "rank": 27,
+   "rank": 19,
    "symbol": "BNB",
-   "volume_usd": 1072247529.5069996
+   "volume_usd": 1089602081.4526522
   },
   {
-   "crypto_id": 40551,
-   "exchanges": 25,
+   "crypto_id": 38153,
+   "exchanges": 22,
    "markets": 26,
-   "rank": 28,
-   "symbol": "KORU",
-   "volume_usd": 1024698233.973858
+   "rank": 20,
+   "symbol": "NVDA",
+   "volume_usd": 1059826967.3340204
   },
   {
-   "crypto_id": 39158,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 29,
-   "symbol": "BTW",
-   "volume_usd": 955701321.0822572
-  },
-  {
-   "crypto_id": 22974,
-   "exchanges": 24,
-   "markets": 25,
-   "rank": 30,
-   "symbol": "TAO",
-   "volume_usd": 913505201.6027757
-  },
-  {
-   "crypto_id": 39382,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 31,
-   "symbol": "TRIA",
-   "volume_usd": 866974951.6330937
-  },
-  {
-   "crypto_id": 29216,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 32,
-   "symbol": "UZX",
-   "volume_usd": 866579768.8629515
-  },
-  {
-   "crypto_id": 2130,
+   "crypto_id": 9543,
    "exchanges": 12,
    "markets": 12,
-   "rank": 33,
-   "symbol": "ENJ",
-   "volume_usd": 820731383.8969152
-  },
-  {
-   "crypto_id": 40826,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 34,
-   "symbol": "SNXX",
-   "volume_usd": 789862949.9642103
-  },
-  {
-   "crypto_id": 38154,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 35,
-   "symbol": "CRCL",
-   "volume_usd": 786269719.7755505
-  },
-  {
-   "crypto_id": 39732,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 36,
-   "symbol": "SPY",
-   "volume_usd": 784385719.3787212
-  },
-  {
-   "crypto_id": 20947,
-   "exchanges": 22,
-   "markets": 37,
-   "rank": 37,
-   "symbol": "SUI",
-   "volume_usd": 759964321.1142001
-  },
-  {
-   "crypto_id": 13502,
-   "exchanges": 22,
-   "markets": 25,
-   "rank": 38,
-   "symbol": "WLD",
-   "volume_usd": 748541901.4363272
-  },
-  {
-   "crypto_id": 40560,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 39,
-   "symbol": "TQQQ",
-   "volume_usd": 725206268.8013638
-  },
-  {
-   "crypto_id": 1975,
-   "exchanges": 23,
-   "markets": 38,
-   "rank": 40,
-   "symbol": "LINK",
-   "volume_usd": 704525423.4011505
+   "rank": 21,
+   "symbol": "BICO",
+   "volume_usd": 1047644914.719664
   },
   {
    "crypto_id": 28066,
    "exchanges": 16,
    "markets": 16,
-   "rank": 41,
+   "rank": 22,
    "symbol": "BANANA",
-   "volume_usd": 693204869.0668273
+   "volume_usd": 1008125939.2885518
   },
   {
-   "crypto_id": 40824,
-   "exchanges": 22,
-   "markets": 24,
-   "rank": 42,
-   "symbol": "SKHY",
-   "volume_usd": 687023019.220617
-  },
-  {
-   "crypto_id": 24911,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 43,
-   "symbol": "TURBO",
-   "volume_usd": 648074273.239799
-  },
-  {
-   "crypto_id": 36507,
-   "exchanges": 18,
-   "markets": 20,
-   "rank": 44,
-   "symbol": "PUMP",
-   "volume_usd": 627253087.4813647
+   "crypto_id": 39507,
+   "exchanges": 24,
+   "markets": 27,
+   "rank": 23,
+   "symbol": "SNDK",
+   "volume_usd": 898347046.6871256
   },
   {
    "crypto_id": 30171,
    "exchanges": 24,
    "markets": 30,
-   "rank": 45,
+   "rank": 24,
    "symbol": "ENA",
-   "volume_usd": 595819400.4204142
+   "volume_usd": 857328698.8812228
   },
   {
-   "crypto_id": 39470,
-   "exchanges": 20,
-   "markets": 21,
-   "rank": 46,
-   "symbol": "GOOGL",
-   "volume_usd": 549882380.0727764
-  },
-  {
-   "crypto_id": 7083,
-   "exchanges": 20,
-   "markets": 29,
-   "rank": 47,
-   "symbol": "UNI",
-   "volume_usd": 521036479.8406789
-  },
-  {
-   "crypto_id": 37743,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 48,
-   "symbol": "STAR",
-   "volume_usd": 499910533.56365716
-  },
-  {
-   "crypto_id": 21707,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 49,
-   "symbol": "RED",
-   "volume_usd": 482983087.8300991
-  },
-  {
-   "crypto_id": 39468,
+   "crypto_id": 29216,
    "exchanges": 1,
    "markets": 1,
-   "rank": 50,
-   "symbol": "IXIC",
-   "volume_usd": 479424705.70814085
+   "rank": 25,
+   "symbol": "UZX",
+   "volume_usd": 823386675.513716
   },
   {
-   "crypto_id": 38417,
+   "crypto_id": 22974,
+   "exchanges": 24,
+   "markets": 25,
+   "rank": 26,
+   "symbol": "TAO",
+   "volume_usd": 784193104.1788906
+  },
+  {
+   "crypto_id": 39158,
    "exchanges": 19,
    "markets": 19,
-   "rank": 51,
-   "symbol": "RIVER",
-   "volume_usd": 468636046.8509823
+   "rank": 27,
+   "symbol": "BTW",
+   "volume_usd": 777218917.6568233
   },
   {
-   "crypto_id": 38152,
-   "exchanges": 21,
-   "markets": 22,
-   "rank": 52,
-   "symbol": "TSLA",
-   "volume_usd": 433081807.5464459
-  },
-  {
-   "crypto_id": 24478,
-   "exchanges": 11,
-   "markets": 14,
-   "rank": 53,
-   "symbol": "PEPE",
-   "volume_usd": 397343637.2703077
-  },
-  {
-   "crypto_id": 21159,
-   "exchanges": 24,
-   "markets": 27,
-   "rank": 54,
-   "symbol": "ONDO",
-   "volume_usd": 386039477.94217163
-  },
-  {
-   "crypto_id": 39472,
-   "exchanges": 21,
-   "markets": 23,
-   "rank": 55,
-   "symbol": "INTC",
-   "volume_usd": 384619629.6218637
-  },
-  {
-   "crypto_id": 8646,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 56,
-   "symbol": "MINA",
-   "volume_usd": 362391082.4023485
-  },
-  {
-   "crypto_id": 5805,
-   "exchanges": 23,
-   "markets": 32,
-   "rank": 57,
-   "symbol": "AVAX",
-   "volume_usd": 360153102.57134485
-  },
-  {
-   "crypto_id": 7278,
-   "exchanges": 23,
-   "markets": 30,
-   "rank": 58,
-   "symbol": "AAVE",
-   "volume_usd": 336050041.5747455
-  },
-  {
-   "crypto_id": 39464,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 59,
-   "symbol": "NATGAS",
-   "volume_usd": 333605222.0133072
+   "crypto_id": 39517,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 28,
+   "symbol": "QQQ",
+   "volume_usd": 769713382.5468811
   },
   {
    "crypto_id": 28782,
    "exchanges": 21,
    "markets": 22,
-   "rank": 60,
+   "rank": 29,
    "symbol": "POPCAT",
-   "volume_usd": 333346869.07389486
+   "volume_usd": 726816684.8453127
   },
   {
-   "crypto_id": 39500,
-   "exchanges": 7,
-   "markets": 8,
-   "rank": 61,
-   "symbol": "000660",
-   "volume_usd": 331479975.5032327
-  },
-  {
-   "crypto_id": 35336,
-   "exchanges": 26,
-   "markets": 29,
-   "rank": 62,
-   "symbol": "TRUMP",
-   "volume_usd": 330134333.80765027
-  },
-  {
-   "crypto_id": 5176,
-   "exchanges": 19,
-   "markets": 21,
-   "rank": 63,
-   "symbol": "XAUT",
-   "volume_usd": 321163270.6917104
-  },
-  {
-   "crypto_id": 2,
-   "exchanges": 22,
-   "markets": 32,
-   "rank": 64,
-   "symbol": "LTC",
-   "volume_usd": 313335328.29471624
-  },
-  {
-   "crypto_id": 36300,
+   "crypto_id": 36507,
    "exchanges": 18,
-   "markets": 18,
-   "rank": 65,
-   "symbol": "SKYAI",
-   "volume_usd": 304877608.0204926
+   "markets": 20,
+   "rank": 30,
+   "symbol": "PUMP",
+   "volume_usd": 700133839.0104812
+  },
+  {
+   "crypto_id": 20947,
+   "exchanges": 22,
+   "markets": 37,
+   "rank": 31,
+   "symbol": "SUI",
+   "volume_usd": 692266389.3379493
+  },
+  {
+   "crypto_id": 1975,
+   "exchanges": 23,
+   "markets": 38,
+   "rank": 32,
+   "symbol": "LINK",
+   "volume_usd": 688696556.7597452
+  },
+  {
+   "crypto_id": 13502,
+   "exchanges": 22,
+   "markets": 25,
+   "rank": 33,
+   "symbol": "WLD",
+   "volume_usd": 642266587.4379587
+  },
+  {
+   "crypto_id": 39469,
+   "exchanges": 22,
+   "markets": 24,
+   "rank": 34,
+   "symbol": "MU",
+   "volume_usd": 630434014.4034715
+  },
+  {
+   "crypto_id": 39473,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 35,
+   "symbol": "MSTR",
+   "volume_usd": 620444560.4454997
+  },
+  {
+   "crypto_id": 38869,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 36,
+   "symbol": "US",
+   "volume_usd": 600418921.6951481
   },
   {
    "crypto_id": 35509,
    "exchanges": 22,
    "markets": 22,
-   "rank": 66,
+   "rank": 37,
    "symbol": "VVV",
-   "volume_usd": 301604853.1021364
+   "volume_usd": 570885494.9017836
   },
   {
-   "crypto_id": 39491,
+   "crypto_id": 39501,
+   "exchanges": 24,
+   "markets": 29,
+   "rank": 38,
+   "symbol": "SPCX",
+   "volume_usd": 547649786.5961185
+  },
+  {
+   "crypto_id": 7083,
+   "exchanges": 20,
+   "markets": 29,
+   "rank": 39,
+   "symbol": "UNI",
+   "volume_usd": 516146460.8452893
+  },
+  {
+   "crypto_id": 36133,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 40,
+   "symbol": "HOME",
+   "volume_usd": 494496036.4666601
+  },
+  {
+   "crypto_id": 38154,
    "exchanges": 22,
    "markets": 22,
-   "rank": 67,
-   "symbol": "AAPL",
-   "volume_usd": 298383888.69207555
+   "rank": 41,
+   "symbol": "CRCL",
+   "volume_usd": 488170114.64380085
   },
   {
-   "crypto_id": 39474,
-   "exchanges": 3,
-   "markets": 5,
-   "rank": 68,
-   "symbol": "S&P500",
-   "volume_usd": 285595978.59444064
+   "crypto_id": 40862,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 42,
+   "symbol": "SOXS",
+   "volume_usd": 467526377.9332876
+  },
+  {
+   "crypto_id": 36300,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 43,
+   "symbol": "SKYAI",
+   "volume_usd": 465696458.8796265
+  },
+  {
+   "crypto_id": 40551,
+   "exchanges": 25,
+   "markets": 26,
+   "rank": 44,
+   "symbol": "KORU",
+   "volume_usd": 464252495.346887
+  },
+  {
+   "crypto_id": 24911,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 45,
+   "symbol": "TURBO",
+   "volume_usd": 433623201.2558766
+  },
+  {
+   "crypto_id": 24478,
+   "exchanges": 11,
+   "markets": 14,
+   "rank": 46,
+   "symbol": "PEPE",
+   "volume_usd": 408454812.28018713
+  },
+  {
+   "crypto_id": 33881,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 47,
+   "symbol": "BAN",
+   "volume_usd": 394423977.2861759
+  },
+  {
+   "crypto_id": 7278,
+   "exchanges": 23,
+   "markets": 30,
+   "rank": 48,
+   "symbol": "AAVE",
+   "volume_usd": 391698109.0586909
+  },
+  {
+   "crypto_id": 33597,
+   "exchanges": 22,
+   "markets": 25,
+   "rank": 49,
+   "symbol": "FARTCOIN",
+   "volume_usd": 384874324.1928528
+  },
+  {
+   "crypto_id": 3155,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 50,
+   "symbol": "QNT",
+   "volume_usd": 376980939.07539725
+  },
+  {
+   "crypto_id": 39732,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 51,
+   "symbol": "SPY",
+   "volume_usd": 373844948.4842733
+  },
+  {
+   "crypto_id": 5805,
+   "exchanges": 23,
+   "markets": 32,
+   "rank": 52,
+   "symbol": "AVAX",
+   "volume_usd": 366506290.02894795
+  },
+  {
+   "crypto_id": 38417,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 53,
+   "symbol": "RIVER",
+   "volume_usd": 353598868.36197776
+  },
+  {
+   "crypto_id": 2,
+   "exchanges": 22,
+   "markets": 32,
+   "rank": 54,
+   "symbol": "LTC",
+   "volume_usd": 301566068.9646231
+  },
+  {
+   "crypto_id": 39382,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 55,
+   "symbol": "TRIA",
+   "volume_usd": 291715411.15917826
+  },
+  {
+   "crypto_id": 35336,
+   "exchanges": 26,
+   "markets": 29,
+   "rank": 56,
+   "symbol": "TRUMP",
+   "volume_usd": 263429659.67381072
+  },
+  {
+   "crypto_id": 40824,
+   "exchanges": 22,
+   "markets": 24,
+   "rank": 57,
+   "symbol": "SKHY",
+   "volume_usd": 260692322.59412512
   },
   {
    "crypto_id": 38849,
    "exchanges": 18,
    "markets": 18,
-   "rank": 69,
+   "rank": 58,
    "symbol": "PIEVERSE",
-   "volume_usd": 271002209.1306567
+   "volume_usd": 257339683.1588204
   },
   {
-   "crypto_id": 1831,
-   "exchanges": 23,
-   "markets": 31,
-   "rank": 70,
-   "symbol": "BCH",
-   "volume_usd": 257980014.6499927
-  },
-  {
-   "crypto_id": 39945,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 71,
-   "symbol": "DRAM",
-   "volume_usd": 253533388.83580336
-  },
-  {
-   "crypto_id": 39700,
-   "exchanges": 1,
-   "markets": 2,
-   "rank": 72,
-   "symbol": "BMNRX",
-   "volume_usd": 239686951.26288363
-  },
-  {
-   "crypto_id": 37593,
+   "crypto_id": 40560,
    "exchanges": 19,
    "markets": 19,
-   "rank": 73,
-   "symbol": "PROVE",
-   "volume_usd": 237506692.70371184
+   "rank": 59,
+   "symbol": "TQQQ",
+   "volume_usd": 256138407.417419
   },
   {
-   "crypto_id": 10508,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 74,
-   "symbol": "FLUID",
-   "volume_usd": 234739706.53444767
-  },
-  {
-   "crypto_id": 39475,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 75,
-   "symbol": "PLTR",
-   "volume_usd": 234568773.36650977
-  },
-  {
-   "crypto_id": 40561,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 76,
-   "symbol": "SQQQ",
-   "volume_usd": 234388840.53250805
-  },
-  {
-   "crypto_id": 39467,
-   "exchanges": 9,
-   "markets": 9,
-   "rank": 77,
-   "symbol": "XCU",
-   "volume_usd": 221414847.20487475
-  },
-  {
-   "crypto_id": 39513,
-   "exchanges": 22,
-   "markets": 23,
-   "rank": 78,
-   "symbol": "META",
-   "volume_usd": 218151143.3331989
-  },
-  {
-   "crypto_id": 39332,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 79,
-   "symbol": "ZAMA",
-   "volume_usd": 211454854.43783668
-  },
-  {
-   "crypto_id": 39483,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 80,
-   "symbol": "COIN",
-   "volume_usd": 211286615.31606543
-  },
-  {
-   "crypto_id": 40675,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 81,
-   "symbol": "MUU",
-   "volume_usd": 208329165.21232918
-  },
-  {
-   "crypto_id": 40021,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 82,
-   "symbol": "NBIS",
-   "volume_usd": 199798752.20512274
-  },
-  {
-   "crypto_id": 39946,
-   "exchanges": 23,
-   "markets": 23,
-   "rank": 83,
-   "symbol": "MRVL",
-   "volume_usd": 198827882.07697508
+   "crypto_id": 37743,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 60,
+   "symbol": "STAR",
+   "volume_usd": 255342561.49318132
   },
   {
    "crypto_id": 34466,
    "exchanges": 23,
    "markets": 25,
-   "rank": 84,
+   "rank": 61,
    "symbol": "PENGU",
-   "volume_usd": 197833716.12941575
-  },
-  {
-   "crypto_id": 30986,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 85,
-   "symbol": "KMNO",
-   "volume_usd": 193692870.72031635
-  },
-  {
-   "crypto_id": 39125,
-   "exchanges": 21,
-   "markets": 22,
-   "rank": 86,
-   "symbol": "LIT",
-   "volume_usd": 191475608.8666222
-  },
-  {
-   "crypto_id": 26959,
-   "exchanges": 5,
-   "markets": 5,
-   "rank": 87,
-   "symbol": "HOME",
-   "volume_usd": 186918924.9479649
-  },
-  {
-   "crypto_id": 39670,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 88,
-   "symbol": "BMNR",
-   "volume_usd": 185003713.4097163
-  },
-  {
-   "crypto_id": 39490,
-   "exchanges": 24,
-   "markets": 24,
-   "rank": 89,
-   "symbol": "TSM",
-   "volume_usd": 183514611.97865024
-  },
-  {
-   "crypto_id": 7226,
-   "exchanges": 21,
-   "markets": 22,
-   "rank": 90,
-   "symbol": "INJ",
-   "volume_usd": 176244458.53082204
+   "volume_usd": 246910195.8517767
   },
   {
    "crypto_id": 22861,
    "exchanges": 24,
    "markets": 27,
-   "rank": 91,
+   "rank": 62,
    "symbol": "TIA",
-   "volume_usd": 169423790.94579327
+   "volume_usd": 245014951.91852152
   },
   {
-   "crypto_id": 4705,
-   "exchanges": 18,
-   "markets": 19,
-   "rank": 92,
-   "symbol": "PAXG",
-   "volume_usd": 167262444.42347938
-  },
-  {
-   "crypto_id": 4944,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 93,
-   "symbol": "TRB",
-   "volume_usd": 163595065.93443647
-  },
-  {
-   "crypto_id": 4642,
+   "crypto_id": 21159,
    "exchanges": 24,
    "markets": 27,
-   "rank": 94,
-   "symbol": "HBAR",
-   "volume_usd": 162504102.9263922
+   "rank": 63,
+   "symbol": "ONDO",
+   "volume_usd": 241711443.7125439
+  },
+  {
+   "crypto_id": 1831,
+   "exchanges": 23,
+   "markets": 31,
+   "rank": 64,
+   "symbol": "BCH",
+   "volume_usd": 239333079.61141312
+  },
+  {
+   "crypto_id": 38152,
+   "exchanges": 21,
+   "markets": 22,
+   "rank": 65,
+   "symbol": "TSLA",
+   "volume_usd": 230447547.3929207
+  },
+  {
+   "crypto_id": 1958,
+   "exchanges": 21,
+   "markets": 24,
+   "rank": 66,
+   "symbol": "TRX",
+   "volume_usd": 210936883.03993055
+  },
+  {
+   "crypto_id": 7226,
+   "exchanges": 21,
+   "markets": 22,
+   "rank": 67,
+   "symbol": "INJ",
+   "volume_usd": 209846409.0936087
+  },
+  {
+   "crypto_id": 39468,
+   "exchanges": 1,
+   "markets": 1,
+   "rank": 68,
+   "symbol": "IXIC",
+   "volume_usd": 209818193.4825577
+  },
+  {
+   "crypto_id": 39470,
+   "exchanges": 20,
+   "markets": 21,
+   "rank": 69,
+   "symbol": "GOOGL",
+   "volume_usd": 207342001.0458189
+  },
+  {
+   "crypto_id": 39125,
+   "exchanges": 21,
+   "markets": 22,
+   "rank": 70,
+   "symbol": "LIT",
+   "volume_usd": 202882954.51975253
+  },
+  {
+   "crypto_id": 39700,
+   "exchanges": 1,
+   "markets": 2,
+   "rank": 71,
+   "symbol": "BMNRX",
+   "volume_usd": 192101810.10721973
+  },
+  {
+   "crypto_id": 40826,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 72,
+   "symbol": "SNXX",
+   "volume_usd": 186768291.79282114
+  },
+  {
+   "crypto_id": 39500,
+   "exchanges": 7,
+   "markets": 8,
+   "rank": 73,
+   "symbol": "000660",
+   "volume_usd": 168902867.54778725
   },
   {
    "crypto_id": 25028,
    "exchanges": 24,
    "markets": 27,
-   "rank": 95,
+   "rank": 74,
    "symbol": "ORDI",
-   "volume_usd": 160448788.6383238
-  },
-  {
-   "crypto_id": 38231,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 96,
-   "symbol": "MMT",
-   "volume_usd": 159363364.990429
-  },
-  {
-   "crypto_id": 39871,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 97,
-   "symbol": "AVGO",
-   "volume_usd": 156268268.4617726
-  },
-  {
-   "crypto_id": 10903,
-   "exchanges": 6,
-   "markets": 6,
-   "rank": 98,
-   "symbol": "C98",
-   "volume_usd": 154797012.35346842
-  },
-  {
-   "crypto_id": 39654,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 99,
-   "symbol": "EWY",
-   "volume_usd": 152636200.50825378
-  },
-  {
-   "crypto_id": 39497,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 100,
-   "symbol": "CRWV",
-   "volume_usd": 149637194.5147606
-  },
-  {
-   "crypto_id": 40751,
-   "exchanges": 7,
-   "markets": 7,
-   "rank": 101,
-   "symbol": "CLSK",
-   "volume_usd": 149612733.43765393
-  },
-  {
-   "crypto_id": 4030,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 102,
-   "symbol": "ALGO",
-   "volume_usd": 146733051.13020435
-  },
-  {
-   "crypto_id": 512,
-   "exchanges": 20,
-   "markets": 24,
-   "rank": 103,
-   "symbol": "XLM",
-   "volume_usd": 144931864.01044375
+   "volume_usd": 161577254.2369288
   },
   {
    "crypto_id": 2280,
    "exchanges": 21,
    "markets": 25,
-   "rank": 104,
+   "rank": 75,
    "symbol": "FIL",
-   "volume_usd": 142569242.80685085
+   "volume_usd": 155010197.2431506
+  },
+  {
+   "crypto_id": 4944,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 76,
+   "symbol": "TRB",
+   "volume_usd": 153993597.66815042
+  },
+  {
+   "crypto_id": 39474,
+   "exchanges": 3,
+   "markets": 5,
+   "rank": 77,
+   "symbol": "S&P500",
+   "volume_usd": 150834981.80398878
+  },
+  {
+   "crypto_id": 6636,
+   "exchanges": 22,
+   "markets": 26,
+   "rank": 78,
+   "symbol": "DOT",
+   "volume_usd": 145982241.8842124
+  },
+  {
+   "crypto_id": 11841,
+   "exchanges": 21,
+   "markets": 24,
+   "rank": 79,
+   "symbol": "ARB",
+   "volume_usd": 144192707.6478582
+  },
+  {
+   "crypto_id": 10508,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 80,
+   "symbol": "FLUID",
+   "volume_usd": 143666473.51491433
+  },
+  {
+   "crypto_id": 38231,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 81,
+   "symbol": "MMT",
+   "volume_usd": 135003611.57100257
+  },
+  {
+   "crypto_id": 21707,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 82,
+   "symbol": "RED",
+   "volume_usd": 132989019.37934569
+  },
+  {
+   "crypto_id": 512,
+   "exchanges": 20,
+   "markets": 24,
+   "rank": 83,
+   "symbol": "XLM",
+   "volume_usd": 132372229.03366573
+  },
+  {
+   "crypto_id": 4642,
+   "exchanges": 24,
+   "markets": 27,
+   "rank": 84,
+   "symbol": "HBAR",
+   "volume_usd": 131236672.53108998
+  },
+  {
+   "crypto_id": 39472,
+   "exchanges": 21,
+   "markets": 23,
+   "rank": 85,
+   "symbol": "INTC",
+   "volume_usd": 125868995.42151737
+  },
+  {
+   "crypto_id": 29814,
+   "exchanges": 24,
+   "markets": 26,
+   "rank": 86,
+   "symbol": "ETHFI",
+   "volume_usd": 122767316.40760629
+  },
+  {
+   "crypto_id": 1321,
+   "exchanges": 22,
+   "markets": 24,
+   "rank": 87,
+   "symbol": "ETC",
+   "volume_usd": 121902449.46931897
+  },
+  {
+   "crypto_id": 39483,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 88,
+   "symbol": "COIN",
+   "volume_usd": 119128127.16074516
+  },
+  {
+   "crypto_id": 26997,
+   "exchanges": 24,
+   "markets": 24,
+   "rank": 89,
+   "symbol": "ZRO",
+   "volume_usd": 118212036.10525593
+  },
+  {
+   "crypto_id": 39042,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 90,
+   "symbol": "POWER",
+   "volume_usd": 116413805.41208301
+  },
+  {
+   "crypto_id": 35491,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 91,
+   "symbol": "M",
+   "volume_usd": 114408592.50232898
+  },
+  {
+   "crypto_id": 39491,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 92,
+   "symbol": "AAPL",
+   "volume_usd": 109873809.39845985
+  },
+  {
+   "crypto_id": 3773,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 93,
+   "symbol": "FET",
+   "volume_usd": 109824672.53059238
+  },
+  {
+   "crypto_id": 8916,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 94,
+   "symbol": "ICP",
+   "volume_usd": 109113360.1787326
+  },
+  {
+   "crypto_id": 3794,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 95,
+   "symbol": "ATOM",
+   "volume_usd": 108773760.24270487
+  },
+  {
+   "crypto_id": 21794,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 96,
+   "symbol": "APT",
+   "volume_usd": 107202187.87710303
+  },
+  {
+   "crypto_id": 2130,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 97,
+   "symbol": "ENJ",
+   "volume_usd": 106217897.01346496
+  },
+  {
+   "crypto_id": 4030,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 98,
+   "symbol": "ALGO",
+   "volume_usd": 102607455.2220939
+  },
+  {
+   "crypto_id": 40561,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 99,
+   "symbol": "SQQQ",
+   "volume_usd": 99445745.59051563
+  },
+  {
+   "crypto_id": 39464,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 100,
+   "symbol": "NATGAS",
+   "volume_usd": 98816976.27322309
+  },
+  {
+   "crypto_id": 36828,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 101,
+   "symbol": "USELESS",
+   "volume_usd": 95653434.83453366
   },
   {
    "crypto_id": 29270,
    "exchanges": 22,
    "markets": 22,
-   "rank": 105,
+   "rank": 102,
    "symbol": "AERO",
-   "volume_usd": 140689901.26212955
+   "volume_usd": 92866510.12216063
   },
   {
-   "crypto_id": 39471,
+   "crypto_id": 3897,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 103,
+   "symbol": "OKB",
+   "volume_usd": 92693035.91645132
+  },
+  {
+   "crypto_id": 26959,
+   "exchanges": 5,
+   "markets": 5,
+   "rank": 104,
+   "symbol": "HOME",
+   "volume_usd": 91783723.60719366
+  },
+  {
+   "crypto_id": 11840,
    "exchanges": 21,
    "markets": 22,
+   "rank": 105,
+   "symbol": "OP",
+   "volume_usd": 91472764.05563594
+  },
+  {
+   "crypto_id": 38750,
+   "exchanges": 13,
+   "markets": 13,
    "rank": 106,
-   "symbol": "AMZN",
-   "volume_usd": 135308531.77599227
+   "symbol": "ON",
+   "volume_usd": 90225082.8872064
   },
   {
    "crypto_id": 131,
@@ -854,1535 +854,1535 @@
    "markets": 14,
    "rank": 107,
    "symbol": "DASH",
-   "volume_usd": 135292712.46850422
+   "volume_usd": 88942959.58054109
   },
   {
-   "crypto_id": 3794,
-   "exchanges": 21,
-   "markets": 21,
+   "crypto_id": 38159,
+   "exchanges": 12,
+   "markets": 12,
    "rank": 108,
-   "symbol": "ATOM",
-   "volume_usd": 133492308.77819414
-  },
-  {
-   "crypto_id": 39944,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 109,
-   "symbol": "LITE",
-   "volume_usd": 132044957.55318104
-  },
-  {
-   "crypto_id": 26997,
-   "exchanges": 24,
-   "markets": 24,
-   "rank": 110,
-   "symbol": "ZRO",
-   "volume_usd": 129740219.66268316
-  },
-  {
-   "crypto_id": 11841,
-   "exchanges": 21,
-   "markets": 24,
-   "rank": 111,
-   "symbol": "ARB",
-   "volume_usd": 129337408.14402743
-  },
-  {
-   "crypto_id": 33597,
-   "exchanges": 22,
-   "markets": 25,
-   "rank": 112,
-   "symbol": "FARTCOIN",
-   "volume_usd": 128228518.16667022
-  },
-  {
-   "crypto_id": 1958,
-   "exchanges": 21,
-   "markets": 24,
-   "rank": 113,
-   "symbol": "TRX",
-   "volume_usd": 124253626.70854253
-  },
-  {
-   "crypto_id": 37263,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 114,
-   "symbol": "CC",
-   "volume_usd": 118586825.7219288
-  },
-  {
-   "crypto_id": 29814,
-   "exchanges": 24,
-   "markets": 26,
-   "rank": 115,
-   "symbol": "ETHFI",
-   "volume_usd": 117448558.71933438
-  },
-  {
-   "crypto_id": 6636,
-   "exchanges": 22,
-   "markets": 26,
-   "rank": 116,
-   "symbol": "DOT",
-   "volume_usd": 115869494.12529579
-  },
-  {
-   "crypto_id": 40117,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 117,
-   "symbol": "IREN",
-   "volume_usd": 115559903.56531982
-  },
-  {
-   "crypto_id": 3897,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 118,
-   "symbol": "OKB",
-   "volume_usd": 115127212.88411957
-  },
-  {
-   "crypto_id": 39170,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 119,
-   "symbol": "COLLECT",
-   "volume_usd": 113499017.38113673
-  },
-  {
-   "crypto_id": 3155,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 120,
-   "symbol": "QNT",
-   "volume_usd": 112708642.20940708
-  },
-  {
-   "crypto_id": 39478,
-   "exchanges": 20,
-   "markets": 21,
-   "rank": 121,
-   "symbol": "HOOD",
-   "volume_usd": 111021575.2023666
-  },
-  {
-   "crypto_id": 1321,
-   "exchanges": 22,
-   "markets": 24,
-   "rank": 122,
-   "symbol": "ETC",
-   "volume_usd": 110464902.44935957
-  },
-  {
-   "crypto_id": 33881,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 123,
-   "symbol": "BAN",
-   "volume_usd": 103226944.58435564
-  },
-  {
-   "crypto_id": 40938,
-   "exchanges": 24,
-   "markets": 24,
-   "rank": 124,
-   "symbol": "PONS",
-   "volume_usd": 103100192.41487537
-  },
-  {
-   "crypto_id": 37070,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 125,
-   "symbol": "ICNT",
-   "volume_usd": 100507555.94545123
-  },
-  {
-   "crypto_id": 8916,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 126,
-   "symbol": "ICP",
-   "volume_usd": 96966413.06213851
-  },
-  {
-   "crypto_id": 38014,
-   "exchanges": 1,
-   "markets": 2,
-   "rank": 127,
-   "symbol": "MUON",
-   "volume_usd": 96289407.23188509
-  },
-  {
-   "crypto_id": 39482,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 128,
-   "symbol": "ORCL",
-   "volume_usd": 96245037.25926977
-  },
-  {
-   "crypto_id": 36828,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 129,
-   "symbol": "USELESS",
-   "volume_usd": 94867642.73202507
-  },
-  {
-   "crypto_id": 33120,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 130,
-   "symbol": "INIT",
-   "volume_usd": 94746417.89233977
-  },
-  {
-   "crypto_id": 3773,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 131,
-   "symbol": "FET",
-   "volume_usd": 94494016.32318953
-  },
-  {
-   "crypto_id": 34812,
-   "exchanges": 19,
-   "markets": 21,
-   "rank": 132,
-   "symbol": "BIO",
-   "volume_usd": 94484220.77814451
-  },
-  {
-   "crypto_id": 2416,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 133,
-   "symbol": "THETA",
-   "volume_usd": 93361488.01377143
-  },
-  {
-   "crypto_id": 32778,
-   "exchanges": 3,
-   "markets": 4,
-   "rank": 134,
-   "symbol": "DOGE",
-   "volume_usd": 92739175.49116117
-  },
-  {
-   "crypto_id": 21794,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 135,
-   "symbol": "APT",
-   "volume_usd": 91524079.0966602
-  },
-  {
-   "crypto_id": 19269,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 136,
-   "symbol": "COW",
-   "volume_usd": 90615305.14170663
-  },
-  {
-   "crypto_id": 39514,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 137,
-   "symbol": "USAR",
-   "volume_usd": 90224738.57384944
-  },
-  {
-   "crypto_id": 6538,
-   "exchanges": 23,
-   "markets": 25,
-   "rank": 138,
-   "symbol": "CRV",
-   "volume_usd": 89827065.241178
-  },
-  {
-   "crypto_id": 11840,
-   "exchanges": 21,
-   "markets": 22,
-   "rank": 139,
-   "symbol": "OP",
-   "volume_usd": 87228683.59256254
-  },
-  {
-   "crypto_id": 29210,
-   "exchanges": 24,
-   "markets": 24,
-   "rank": 140,
-   "symbol": "JUP",
-   "volume_usd": 87007330.93966961
+   "symbol": "HEMI",
+   "volume_usd": 88333403.2584698
   },
   {
    "crypto_id": 5632,
    "exchanges": 16,
    "markets": 16,
-   "rank": 141,
+   "rank": 109,
    "symbol": "AR",
-   "volume_usd": 86300531.1022382
+   "volume_usd": 88108471.07803774
   },
   {
-   "crypto_id": 40229,
+   "crypto_id": 5176,
+   "exchanges": 19,
+   "markets": 21,
+   "rank": 110,
+   "symbol": "XAUT",
+   "volume_usd": 86360571.24874112
+  },
+  {
+   "crypto_id": 39513,
+   "exchanges": 22,
+   "markets": 23,
+   "rank": 111,
+   "symbol": "META",
+   "volume_usd": 85657552.58577695
+  },
+  {
+   "crypto_id": 2416,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 112,
+   "symbol": "THETA",
+   "volume_usd": 85436236.46829242
+  },
+  {
+   "crypto_id": 40938,
+   "exchanges": 24,
+   "markets": 24,
+   "rank": 113,
+   "symbol": "PONS",
+   "volume_usd": 85094798.92295742
+  },
+  {
+   "crypto_id": 39670,
    "exchanges": 19,
    "markets": 19,
-   "rank": 142,
-   "symbol": "UVXY",
-   "volume_usd": 86234355.11696891
+   "rank": 114,
+   "symbol": "BMNR",
+   "volume_usd": 82991020.98288912
   },
   {
-   "crypto_id": 4157,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 143,
-   "symbol": "RUNE",
-   "volume_usd": 85385368.4037891
+   "crypto_id": 6538,
+   "exchanges": 23,
+   "markets": 25,
+   "rank": 115,
+   "symbol": "CRV",
+   "volume_usd": 81814684.09336366
   },
   {
-   "crypto_id": 40092,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 144,
-   "symbol": "O",
-   "volume_usd": 84993256.90632546
-  },
-  {
-   "crypto_id": 4948,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 145,
-   "symbol": "CKB",
-   "volume_usd": 82391883.08240555
-  },
-  {
-   "crypto_id": 36492,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 146,
-   "symbol": "ACU",
-   "volume_usd": 81417454.68518153
-  },
-  {
-   "crypto_id": 328,
-   "exchanges": 11,
-   "markets": 12,
-   "rank": 147,
-   "symbol": "XMR",
-   "volume_usd": 80167554.37884367
-  },
-  {
-   "crypto_id": 40685,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 148,
-   "symbol": "NVDA",
-   "volume_usd": 77139850.73527047
-  },
-  {
-   "crypto_id": 39495,
-   "exchanges": 18,
-   "markets": 19,
-   "rank": 149,
-   "symbol": "MSFT",
-   "volume_usd": 76710144.861323
-  },
-  {
-   "crypto_id": 40238,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 150,
-   "symbol": "SPCX",
-   "volume_usd": 75337056.66923994
-  },
-  {
-   "crypto_id": 33251,
-   "exchanges": 24,
-   "markets": 28,
-   "rank": 151,
-   "symbol": "WLFI",
-   "volume_usd": 75234024.82609782
-  },
-  {
-   "crypto_id": 23149,
-   "exchanges": 27,
-   "markets": 28,
-   "rank": 152,
-   "symbol": "SEI",
-   "volume_usd": 75187073.12386966
-  },
-  {
-   "crypto_id": 40064,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 153,
-   "symbol": "BE",
-   "volume_usd": 72874583.07332249
-  },
-  {
-   "crypto_id": 39931,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 154,
-   "symbol": "CBRS",
-   "volume_usd": 70514178.2464733
+   "crypto_id": 40021,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 116,
+   "symbol": "NBIS",
+   "volume_usd": 81749868.81098317
   },
   {
    "crypto_id": 36645,
    "exchanges": 20,
    "markets": 20,
-   "rank": 155,
+   "rank": 117,
    "symbol": "XPL",
-   "volume_usd": 69707527.89721146
+   "volume_usd": 81301217.64398609
   },
   {
-   "crypto_id": 30494,
-   "exchanges": 22,
-   "markets": 23,
-   "rank": 156,
-   "symbol": "EIGEN",
-   "volume_usd": 69019715.31302142
-  },
-  {
-   "crypto_id": 42531,
+   "crypto_id": 4157,
    "exchanges": 17,
    "markets": 17,
-   "rank": 157,
-   "symbol": "MSTU",
-   "volume_usd": 68105729.0026126
+   "rank": 118,
+   "symbol": "RUNE",
+   "volume_usd": 81070842.0093903
   },
   {
-   "crypto_id": 35491,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 158,
-   "symbol": "M",
-   "volume_usd": 67277298.83319928
-  },
-  {
-   "crypto_id": 39503,
-   "exchanges": 5,
-   "markets": 5,
-   "rank": 159,
-   "symbol": "005930",
-   "volume_usd": 66145539.127177395
-  },
-  {
-   "crypto_id": 38863,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 160,
-   "symbol": "TRUST",
-   "volume_usd": 63090678.52767485
-  },
-  {
-   "crypto_id": 39994,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 161,
-   "symbol": "ARM",
-   "volume_usd": 62027081.19250824
-  },
-  {
-   "crypto_id": 38634,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 162,
-   "symbol": "CLO",
-   "volume_usd": 60951303.69296229
-  },
-  {
-   "crypto_id": 40825,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 163,
-   "symbol": "INTW",
-   "volume_usd": 60571020.30755437
-  },
-  {
-   "crypto_id": 29587,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 164,
-   "symbol": "W",
-   "volume_usd": 59953761.90809252
-  },
-  {
-   "crypto_id": 5994,
-   "exchanges": 10,
-   "markets": 12,
-   "rank": 165,
-   "symbol": "SHIB",
-   "volume_usd": 59899189.41253423
-  },
-  {
-   "crypto_id": 40067,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 166,
-   "symbol": "AAOI",
-   "volume_usd": 59559318.19009186
-  },
-  {
-   "crypto_id": 38466,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 167,
-   "symbol": "BLESS",
-   "volume_usd": 59195631.78284585
-  },
-  {
-   "crypto_id": 38963,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 168,
-   "symbol": "FIGHT",
-   "volume_usd": 59040010.51910263
-  },
-  {
-   "crypto_id": 39990,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 169,
-   "symbol": "WDC",
-   "volume_usd": 58963491.50799987
-  },
-  {
-   "crypto_id": 28752,
-   "exchanges": 26,
+   "crypto_id": 33251,
+   "exchanges": 24,
    "markets": 28,
-   "rank": 170,
-   "symbol": "WIF",
-   "volume_usd": 58470432.82407417
-  },
-  {
-   "crypto_id": 36341,
-   "exchanges": 23,
-   "markets": 23,
-   "rank": 171,
-   "symbol": "ASTER",
-   "volume_usd": 58297742.078713536
-  },
-  {
-   "crypto_id": 39035,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 172,
-   "symbol": "ZKP",
-   "volume_usd": 58185389.64266227
-  },
-  {
-   "crypto_id": 42323,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 173,
-   "symbol": "CYPH",
-   "volume_usd": 57906461.235060096
-  },
-  {
-   "crypto_id": 38299,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 174,
-   "symbol": "AVNT",
-   "volume_usd": 57659653.407632895
-  },
-  {
-   "crypto_id": 29420,
-   "exchanges": 23,
-   "markets": 23,
-   "rank": 175,
-   "symbol": "VIRTUAL",
-   "volume_usd": 57540942.68842044
-  },
-  {
-   "crypto_id": 38056,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 176,
-   "symbol": "CRCLON",
-   "volume_usd": 56995317.51367095
-  },
-  {
-   "crypto_id": 38376,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 177,
-   "symbol": "EVAA",
-   "volume_usd": 56949106.15049612
-  },
-  {
-   "crypto_id": 38093,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 178,
-   "symbol": "NVDAON",
-   "volume_usd": 55929185.78327425
-  },
-  {
-   "crypto_id": 39960,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 179,
-   "symbol": "MINIMAX",
-   "volume_usd": 54989800.013119794
-  },
-  {
-   "crypto_id": 36041,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 180,
-   "symbol": "MUBARAK",
-   "volume_usd": 53567992.208243854
-  },
-  {
-   "crypto_id": 40087,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 181,
-   "symbol": "AMAT",
-   "volume_usd": 52126582.1157924
-  },
-  {
-   "crypto_id": 36275,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 182,
-   "symbol": "SUP",
-   "volume_usd": 51602163.44776227
-  },
-  {
-   "crypto_id": 33405,
-   "exchanges": 7,
-   "markets": 7,
-   "rank": 183,
-   "symbol": "KOMA",
-   "volume_usd": 51336431.49945268
-  },
-  {
-   "crypto_id": 35702,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 184,
-   "symbol": "NIL",
-   "volume_usd": 49745044.26238626
-  },
-  {
-   "crypto_id": 38837,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 185,
-   "symbol": "BEAT",
-   "volume_usd": 49607136.0659038
-  },
-  {
-   "crypto_id": 38513,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 186,
-   "symbol": "EDEN",
-   "volume_usd": 48479199.95116669
-  },
-  {
-   "crypto_id": 32956,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 187,
-   "symbol": "GRASS",
-   "volume_usd": 48420077.514863394
-  },
-  {
-   "crypto_id": 41071,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 188,
-   "symbol": "SKUU",
-   "volume_usd": 48117931.728513345
-  },
-  {
-   "crypto_id": 8000,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 189,
-   "symbol": "LDO",
-   "volume_usd": 46740495.14783805
-  },
-  {
-   "crypto_id": 38482,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 190,
-   "symbol": "FF",
-   "volume_usd": 46525947.66268395
-  },
-  {
-   "crypto_id": 39042,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 191,
-   "symbol": "POWER",
-   "volume_usd": 45791751.80532033
-  },
-  {
-   "crypto_id": 40974,
-   "exchanges": 18,
-   "markets": 19,
-   "rank": 192,
-   "symbol": "UNITREE",
-   "volume_usd": 44619409.19565662
-  },
-  {
-   "crypto_id": 38092,
-   "exchanges": 2,
-   "markets": 2,
-   "rank": 193,
-   "symbol": "MSTRON",
-   "volume_usd": 43909982.350526854
-  },
-  {
-   "crypto_id": 30372,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 194,
-   "symbol": "SAGA",
-   "volume_usd": 43648662.8818664
-  },
-  {
-   "crypto_id": 30495,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 195,
-   "symbol": "MON",
-   "volume_usd": 42005861.141698174
-  },
-  {
-   "crypto_id": 42011,
-   "exchanges": 5,
-   "markets": 5,
-   "rank": 196,
-   "symbol": "CNPY",
-   "volume_usd": 41843231.7953683
-  },
-  {
-   "crypto_id": 1698,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 197,
-   "symbol": "ZEN",
-   "volume_usd": 41591068.989404015
-  },
-  {
-   "crypto_id": 40543,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 198,
-   "symbol": "ZHIPU",
-   "volume_usd": 41393188.78923649
-  },
-  {
-   "crypto_id": 24091,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 199,
-   "symbol": "ZK",
-   "volume_usd": 41281513.279011056
-  },
-  {
-   "crypto_id": 38353,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 200,
-   "symbol": "MET",
-   "volume_usd": 40531186.2152416
-  },
-  {
-   "crypto_id": 40199,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 201,
-   "symbol": "PANW",
-   "volume_usd": 40107060.521382414
-  },
-  {
-   "crypto_id": 4066,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 202,
-   "symbol": "CHZ",
-   "volume_usd": 39751015.953553356
-  },
-  {
-   "crypto_id": 36296,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 203,
-   "symbol": "BANK",
-   "volume_usd": 39380775.634875
-  },
-  {
-   "crypto_id": 37637,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 204,
-   "symbol": "SOMI",
-   "volume_usd": 39293847.66521799
-  },
-  {
-   "crypto_id": 39948,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 205,
-   "symbol": "RKLB",
-   "volume_usd": 39044522.71902287
-  },
-  {
-   "crypto_id": 41072,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 206,
-   "symbol": "SKDD",
-   "volume_usd": 38979631.73081952
-  },
-  {
-   "crypto_id": 38554,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 207,
-   "symbol": "KGEN",
-   "volume_usd": 38893263.06327435
-  },
-  {
-   "crypto_id": 38175,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 208,
-   "symbol": "TAKE",
-   "volume_usd": 38799465.5773922
-  },
-  {
-   "crypto_id": 37414,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 209,
-   "symbol": "ESPORTS",
-   "volume_usd": 38764028.16651698
-  },
-  {
-   "crypto_id": 20396,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 210,
-   "symbol": "KAS",
-   "volume_usd": 38733156.227864586
-  },
-  {
-   "crypto_id": 40686,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 211,
-   "symbol": "QQQ",
-   "volume_usd": 38533231.49237433
-  },
-  {
-   "crypto_id": 3602,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 212,
-   "symbol": "BSV",
-   "volume_usd": 38287639.62258115
-  },
-  {
-   "crypto_id": 35537,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 213,
-   "symbol": "JELLYJELLY",
-   "volume_usd": 37978091.75692743
-  },
-  {
-   "crypto_id": 40559,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 214,
-   "symbol": "MVLL",
-   "volume_usd": 37706478.93130863
-  },
-  {
-   "crypto_id": 40204,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 215,
-   "symbol": "AXTI",
-   "volume_usd": 37296027.80410561
-  },
-  {
-   "crypto_id": 38651,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 216,
-   "symbol": "YB",
-   "volume_usd": 36901929.182112254
-  },
-  {
-   "crypto_id": 39995,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 217,
-   "symbol": "COHR",
-   "volume_usd": 36306170.33369272
-  },
-  {
-   "crypto_id": 9481,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 218,
-   "symbol": "PENDLE",
-   "volume_usd": 35912673.61142236
-  },
-  {
-   "crypto_id": 28230,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 219,
-   "symbol": "BIGTIME",
-   "volume_usd": 34944547.6375364
-  },
-  {
-   "crypto_id": 11419,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 220,
-   "symbol": "GRAM",
-   "volume_usd": 34898722.54810636
-  },
-  {
-   "crypto_id": 28177,
-   "exchanges": 23,
-   "markets": 23,
-   "rank": 221,
-   "symbol": "PYTH",
-   "volume_usd": 34691051.89219643
-  },
-  {
-   "crypto_id": 36195,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 222,
-   "symbol": "AGT",
-   "volume_usd": 33730233.95683481
-  },
-  {
-   "crypto_id": 5690,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 223,
-   "symbol": "RENDER",
-   "volume_usd": 33712356.95625107
-  },
-  {
-   "crypto_id": 39800,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 224,
-   "symbol": "OPG",
-   "volume_usd": 33372540.570242595
-  },
-  {
-   "crypto_id": 40088,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 225,
-   "symbol": "DELL",
-   "volume_usd": 32705714.5061841
-  },
-  {
-   "crypto_id": 4847,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 226,
-   "symbol": "STX",
-   "volume_usd": 32534117.654783152
-  },
-  {
-   "crypto_id": 6210,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 227,
-   "symbol": "SAND",
-   "volume_usd": 32391375.706380077
-  },
-  {
-   "crypto_id": 43003,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 228,
-   "symbol": "ANDD",
-   "volume_usd": 31902374.71527396
-  },
-  {
-   "crypto_id": 39870,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 229,
-   "symbol": "CHIP",
-   "volume_usd": 31781410.03963881
-  },
-  {
-   "crypto_id": 41887,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 230,
-   "symbol": "MRNA",
-   "volume_usd": 31562428.84435491
-  },
-  {
-   "crypto_id": 38408,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 231,
-   "symbol": "BARD",
-   "volume_usd": 31124859.42828901
-  },
-  {
-   "crypto_id": 16193,
-   "exchanges": 3,
-   "markets": 3,
-   "rank": 232,
-   "symbol": "PI",
-   "volume_usd": 30441326.12598858
-  },
-  {
-   "crypto_id": 41778,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 233,
-   "symbol": "ZHONGJI",
-   "volume_usd": 30348325.387437668
-  },
-  {
-   "crypto_id": 39485,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 234,
-   "symbol": "OPENAI",
-   "volume_usd": 30096007.15784929
-  },
-  {
-   "crypto_id": 38094,
-   "exchanges": 2,
-   "markets": 2,
-   "rank": 235,
-   "symbol": "QQQON",
-   "volume_usd": 29947462.231223222
-  },
-  {
-   "crypto_id": 39505,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 236,
-   "symbol": "COST",
-   "volume_usd": 29939365.387964707
-  },
-  {
-   "crypto_id": 39064,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 237,
-   "symbol": "NIGHT",
-   "volume_usd": 29435125.891950153
-  },
-  {
-   "crypto_id": 28321,
-   "exchanges": 21,
-   "markets": 23,
-   "rank": 238,
-   "symbol": "POL",
-   "volume_usd": 29419782.913359
-  },
-  {
-   "crypto_id": 38029,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 239,
-   "symbol": "TSLAON",
-   "volume_usd": 29306213.68938056
-  },
-  {
-   "crypto_id": 28541,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 240,
-   "symbol": "JTO",
-   "volume_usd": 29274736.97609087
-  },
-  {
-   "crypto_id": 20314,
-   "exchanges": 8,
-   "markets": 8,
-   "rank": 241,
-   "symbol": "LUNA",
-   "volume_usd": 29251018.357427996
-  },
-  {
-   "crypto_id": 31525,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 242,
-   "symbol": "TAIKO",
-   "volume_usd": 29154292.56417394
-  },
-  {
-   "crypto_id": 8290,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 243,
-   "symbol": "SUPER",
-   "volume_usd": 28889480.950669307
-  },
-  {
-   "crypto_id": 38828,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 244,
-   "symbol": "KITE",
-   "volume_usd": 28416051.47449498
-  },
-  {
-   "crypto_id": 34118,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 245,
-   "symbol": "BANANAS31",
-   "volume_usd": 26897135.778545488
-  },
-  {
-   "crypto_id": 38495,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 246,
-   "symbol": "MIRA",
-   "volume_usd": 26816748.425871518
-  },
-  {
-   "crypto_id": 39932,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 247,
-   "symbol": "QCOM",
-   "volume_usd": 26698861.384963647
-  },
-  {
-   "crypto_id": 7080,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 248,
-   "symbol": "GALA",
-   "volume_usd": 26407680.55467576
-  },
-  {
-   "crypto_id": 28933,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 249,
-   "symbol": "XAI",
-   "volume_usd": 26383969.14295575
-  },
-  {
-   "crypto_id": 40944,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 250,
-   "symbol": "MARSCOIN",
-   "volume_usd": 26182610.031494573
-  },
-  {
-   "crypto_id": 28674,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 251,
-   "symbol": "ACE",
-   "volume_usd": 26119999.878227934
-  },
-  {
-   "crypto_id": 6953,
-   "exchanges": 6,
-   "markets": 6,
-   "rank": 252,
-   "symbol": "FRAX",
-   "volume_usd": 25805629.7030903
-  },
-  {
-   "crypto_id": 38127,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 253,
-   "symbol": "AKE",
-   "volume_usd": 25712648.23088292
+   "rank": 119,
+   "symbol": "WLFI",
+   "volume_usd": 80118197.87919621
+  },
+  {
+   "crypto_id": 29210,
+   "exchanges": 24,
+   "markets": 24,
+   "rank": 120,
+   "symbol": "JUP",
+   "volume_usd": 79583533.10775606
   },
   {
    "crypto_id": 39797,
    "exchanges": 16,
    "markets": 16,
-   "rank": 254,
+   "rank": 121,
    "symbol": "PRL",
-   "volume_usd": 25603682.381867245
+   "volume_usd": 79256348.7111545
   },
   {
-   "crypto_id": 27565,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 255,
-   "symbol": "ARKM",
-   "volume_usd": 25487969.37420809
+   "crypto_id": 10903,
+   "exchanges": 6,
+   "markets": 6,
+   "rank": 122,
+   "symbol": "C98",
+   "volume_usd": 78531996.02295956
   },
   {
-   "crypto_id": 14783,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 256,
-   "symbol": "MAGIC",
-   "volume_usd": 25149248.233983688
-  },
-  {
-   "crypto_id": 37041,
-   "exchanges": 1,
-   "markets": 2,
-   "rank": 257,
-   "symbol": "HOODX",
-   "volume_usd": 25116423.48961824
-  },
-  {
-   "crypto_id": 23095,
-   "exchanges": 14,
-   "markets": 15,
-   "rank": 258,
-   "symbol": "BONK",
-   "volume_usd": 24849165.865194287
-  },
-  {
-   "crypto_id": 39677,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 259,
-   "symbol": "ASML",
-   "volume_usd": 24847065.54232442
-  },
-  {
-   "crypto_id": 5066,
-   "exchanges": 5,
-   "markets": 5,
-   "rank": 260,
-   "symbol": "MON",
-   "volume_usd": 24334342.245648112
-  },
-  {
-   "crypto_id": 28081,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 261,
-   "symbol": "SPX",
-   "volume_usd": 24069027.418869045
-  },
-  {
-   "crypto_id": 38757,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 262,
-   "symbol": "AT",
-   "volume_usd": 24016144.29898545
-  },
-  {
-   "crypto_id": 40857,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 263,
-   "symbol": "CXMT",
-   "volume_usd": 23984744.854985163
-  },
-  {
-   "crypto_id": 35647,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 264,
-   "symbol": "TST",
-   "volume_usd": 23983991.80911998
-  },
-  {
-   "crypto_id": 43004,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 265,
-   "symbol": "ANUU",
-   "volume_usd": 23800344.582810916
-  },
-  {
-   "crypto_id": 40065,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 266,
-   "symbol": "CRWD",
-   "volume_usd": 23651411.244331013
-  },
-  {
-   "crypto_id": 5488,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 267,
-   "symbol": "JST",
-   "volume_usd": 23634915.15884181
-  },
-  {
-   "crypto_id": 30449,
+   "crypto_id": 30986,
    "exchanges": 15,
    "markets": 15,
-   "rank": 268,
-   "symbol": "TNSR",
-   "volume_usd": 23561215.244489778
+   "rank": 123,
+   "symbol": "KMNO",
+   "volume_usd": 78397851.37184776
   },
   {
-   "crypto_id": 39479,
+   "crypto_id": 39945,
    "exchanges": 20,
    "markets": 20,
-   "rank": 269,
-   "symbol": "NFLX",
-   "volume_usd": 23499875.84128989
+   "rank": 124,
+   "symbol": "DRAM",
+   "volume_usd": 78098102.1640564
   },
   {
-   "crypto_id": 34104,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 270,
-   "symbol": "MORPHO",
-   "volume_usd": 23273397.787172798
+   "crypto_id": 39946,
+   "exchanges": 23,
+   "markets": 23,
+   "rank": 125,
+   "symbol": "MRVL",
+   "volume_usd": 76960325.48938732
   },
   {
-   "crypto_id": 41947,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 271,
-   "symbol": "NVDL",
-   "volume_usd": 22921396.23609238
+   "crypto_id": 1816,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 126,
+   "symbol": "CVC",
+   "volume_usd": 76545883.24191901
   },
   {
-   "crypto_id": 28301,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 272,
-   "symbol": "MEME",
-   "volume_usd": 22913238.666929718
+   "crypto_id": 38466,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 127,
+   "symbol": "BLESS",
+   "volume_usd": 76524450.75868882
   },
   {
-   "crypto_id": 41982,
+   "crypto_id": 32778,
+   "exchanges": 3,
+   "markets": 4,
+   "rank": 128,
+   "symbol": "DOGE",
+   "volume_usd": 74536491.11383265
+  },
+  {
+   "crypto_id": 36492,
    "exchanges": 14,
    "markets": 14,
-   "rank": 273,
-   "symbol": "GPRO",
-   "volume_usd": 22548000.10180812
+   "rank": 129,
+   "symbol": "ACU",
+   "volume_usd": 72494684.70755345
   },
   {
-   "crypto_id": 39812,
+   "crypto_id": 37070,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 130,
+   "symbol": "ICNT",
+   "volume_usd": 72179272.5002516
+  },
+  {
+   "crypto_id": 30494,
+   "exchanges": 22,
+   "markets": 23,
+   "rank": 131,
+   "symbol": "EIGEN",
+   "volume_usd": 71988857.22650856
+  },
+  {
+   "crypto_id": 28752,
+   "exchanges": 26,
+   "markets": 28,
+   "rank": 132,
+   "symbol": "WIF",
+   "volume_usd": 69505675.73785408
+  },
+  {
+   "crypto_id": 28230,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 133,
+   "symbol": "BIGTIME",
+   "volume_usd": 68985384.57544582
+  },
+  {
+   "crypto_id": 39471,
+   "exchanges": 21,
+   "markets": 22,
+   "rank": 134,
+   "symbol": "AMZN",
+   "volume_usd": 68183939.65177652
+  },
+  {
+   "crypto_id": 34812,
+   "exchanges": 19,
+   "markets": 21,
+   "rank": 135,
+   "symbol": "BIO",
+   "volume_usd": 65072199.506295204
+  },
+  {
+   "crypto_id": 39654,
    "exchanges": 20,
    "markets": 20,
-   "rank": 274,
-   "symbol": "BASED",
-   "volume_usd": 21796994.06256523
+   "rank": 136,
+   "symbol": "EWY",
+   "volume_usd": 64775261.59925263
+  },
+  {
+   "crypto_id": 38299,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 137,
+   "symbol": "AVNT",
+   "volume_usd": 64305064.44298204
+  },
+  {
+   "crypto_id": 39871,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 138,
+   "symbol": "AVGO",
+   "volume_usd": 64155865.52296109
+  },
+  {
+   "crypto_id": 39332,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 139,
+   "symbol": "ZAMA",
+   "volume_usd": 63944012.98677422
+  },
+  {
+   "crypto_id": 9119,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 140,
+   "symbol": "TLM",
+   "volume_usd": 63725098.45786859
+  },
+  {
+   "crypto_id": 37593,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 141,
+   "symbol": "PROVE",
+   "volume_usd": 63609652.42297968
+  },
+  {
+   "crypto_id": 8646,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 142,
+   "symbol": "MINA",
+   "volume_usd": 62430433.51468067
+  },
+  {
+   "crypto_id": 29587,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 143,
+   "symbol": "W",
+   "volume_usd": 62121698.461043105
+  },
+  {
+   "crypto_id": 4705,
+   "exchanges": 18,
+   "markets": 19,
+   "rank": 144,
+   "symbol": "PAXG",
+   "volume_usd": 61632932.02059961
+  },
+  {
+   "crypto_id": 328,
+   "exchanges": 11,
+   "markets": 12,
+   "rank": 145,
+   "symbol": "XMR",
+   "volume_usd": 60181074.340693004
+  },
+  {
+   "crypto_id": 39475,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 146,
+   "symbol": "PLTR",
+   "volume_usd": 59902844.29885462
+  },
+  {
+   "crypto_id": 39478,
+   "exchanges": 20,
+   "markets": 21,
+   "rank": 147,
+   "symbol": "HOOD",
+   "volume_usd": 58588410.57382543
+  },
+  {
+   "crypto_id": 23149,
+   "exchanges": 27,
+   "markets": 28,
+   "rank": 148,
+   "symbol": "SEI",
+   "volume_usd": 58094334.590569556
+  },
+  {
+   "crypto_id": 4066,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 149,
+   "symbol": "CHZ",
+   "volume_usd": 56355347.6451959
+  },
+  {
+   "crypto_id": 39482,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 150,
+   "symbol": "ORCL",
+   "volume_usd": 53820692.72857395
+  },
+  {
+   "crypto_id": 39497,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 151,
+   "symbol": "CRWV",
+   "volume_usd": 53597967.44279794
+  },
+  {
+   "crypto_id": 29420,
+   "exchanges": 23,
+   "markets": 23,
+   "rank": 152,
+   "symbol": "VIRTUAL",
+   "volume_usd": 53128205.85471593
+  },
+  {
+   "crypto_id": 38376,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 153,
+   "symbol": "EVAA",
+   "volume_usd": 52717706.57282619
+  },
+  {
+   "crypto_id": 33120,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 154,
+   "symbol": "INIT",
+   "volume_usd": 52371631.665008515
+  },
+  {
+   "crypto_id": 40531,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 155,
+   "symbol": "CAP",
+   "volume_usd": 52113733.00144718
+  },
+  {
+   "crypto_id": 38963,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 156,
+   "symbol": "FIGHT",
+   "volume_usd": 51878160.83429536
+  },
+  {
+   "crypto_id": 36275,
+   "exchanges": 1,
+   "markets": 1,
+   "rank": 157,
+   "symbol": "SUP",
+   "volume_usd": 51609378.09214883
+  },
+  {
+   "crypto_id": 8000,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 158,
+   "symbol": "LDO",
+   "volume_usd": 50878232.426589794
+  },
+  {
+   "crypto_id": 36341,
+   "exchanges": 23,
+   "markets": 23,
+   "rank": 159,
+   "symbol": "ASTER",
+   "volume_usd": 50739585.20621408
+  },
+  {
+   "crypto_id": 40675,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 160,
+   "symbol": "MUU",
+   "volume_usd": 50088044.605759084
+  },
+  {
+   "crypto_id": 39944,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 161,
+   "symbol": "LITE",
+   "volume_usd": 49578666.744697616
+  },
+  {
+   "crypto_id": 40238,
+   "exchanges": 1,
+   "markets": 1,
+   "rank": 162,
+   "symbol": "SPCX",
+   "volume_usd": 49480706.63074588
+  },
+  {
+   "crypto_id": 30083,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 163,
+   "symbol": "ATH",
+   "volume_usd": 49216574.90435664
+  },
+  {
+   "crypto_id": 36041,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 164,
+   "symbol": "MUBARAK",
+   "volume_usd": 47975495.252596125
+  },
+  {
+   "crypto_id": 11289,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 165,
+   "symbol": "SPELL",
+   "volume_usd": 47369601.17518215
+  },
+  {
+   "crypto_id": 5994,
+   "exchanges": 10,
+   "markets": 12,
+   "rank": 166,
+   "symbol": "SHIB",
+   "volume_usd": 47015241.337482005
+  },
+  {
+   "crypto_id": 39490,
+   "exchanges": 24,
+   "markets": 24,
+   "rank": 167,
+   "symbol": "TSM",
+   "volume_usd": 46367461.01309565
+  },
+  {
+   "crypto_id": 40092,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 168,
+   "symbol": "O",
+   "volume_usd": 45992566.53002238
+  },
+  {
+   "crypto_id": 39870,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 169,
+   "symbol": "CHIP",
+   "volume_usd": 45632333.202773094
+  },
+  {
+   "crypto_id": 20396,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 170,
+   "symbol": "KAS",
+   "volume_usd": 45449191.67319344
+  },
+  {
+   "crypto_id": 40087,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 171,
+   "symbol": "AMAT",
+   "volume_usd": 44436390.673610345
+  },
+  {
+   "crypto_id": 32956,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 172,
+   "symbol": "GRASS",
+   "volume_usd": 44344859.267042026
+  },
+  {
+   "crypto_id": 38482,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 173,
+   "symbol": "FF",
+   "volume_usd": 43999178.68234482
+  },
+  {
+   "crypto_id": 28321,
+   "exchanges": 21,
+   "markets": 23,
+   "rank": 174,
+   "symbol": "POL",
+   "volume_usd": 43946374.70450051
+  },
+  {
+   "crypto_id": 40117,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 175,
+   "symbol": "IREN",
+   "volume_usd": 43849883.78561995
+  },
+  {
+   "crypto_id": 38339,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 176,
+   "symbol": "UB",
+   "volume_usd": 43588319.9688277
+  },
+  {
+   "crypto_id": 35537,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 177,
+   "symbol": "JELLYJELLY",
+   "volume_usd": 43179542.11126353
+  },
+  {
+   "crypto_id": 30372,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 178,
+   "symbol": "SAGA",
+   "volume_usd": 41691189.56977829
+  },
+  {
+   "crypto_id": 35429,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 179,
+   "symbol": "LAYER",
+   "volume_usd": 41500399.84653898
+  },
+  {
+   "crypto_id": 40944,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 180,
+   "symbol": "MARSCOIN",
+   "volume_usd": 41017926.302757144
+  },
+  {
+   "crypto_id": 7080,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 181,
+   "symbol": "GALA",
+   "volume_usd": 40947086.93421891
+  },
+  {
+   "crypto_id": 37263,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 182,
+   "symbol": "CC",
+   "volume_usd": 39255920.41596305
+  },
+  {
+   "crypto_id": 40685,
+   "exchanges": 1,
+   "markets": 1,
+   "rank": 183,
+   "symbol": "NVDA",
+   "volume_usd": 39178946.29654985
+  },
+  {
+   "crypto_id": 39994,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 184,
+   "symbol": "ARM",
+   "volume_usd": 38043815.5237106
+  },
+  {
+   "crypto_id": 19269,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 185,
+   "symbol": "COW",
+   "volume_usd": 36905780.05488255
+  },
+  {
+   "crypto_id": 42531,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 186,
+   "symbol": "MSTU",
+   "volume_usd": 36845383.73187122
+  },
+  {
+   "crypto_id": 39495,
+   "exchanges": 18,
+   "markets": 19,
+   "rank": 187,
+   "symbol": "MSFT",
+   "volume_usd": 36785217.95238642
+  },
+  {
+   "crypto_id": 36576,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 188,
+   "symbol": "HUMA",
+   "volume_usd": 36336363.69299534
+  },
+  {
+   "crypto_id": 38513,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 189,
+   "symbol": "EDEN",
+   "volume_usd": 35466956.27536026
+  },
+  {
+   "crypto_id": 3602,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 190,
+   "symbol": "BSV",
+   "volume_usd": 35384599.73085533
+  },
+  {
+   "crypto_id": 5690,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 191,
+   "symbol": "RENDER",
+   "volume_usd": 33561419.47724318
+  },
+  {
+   "crypto_id": 36195,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 192,
+   "symbol": "AGT",
+   "volume_usd": 33235285.74150717
+  },
+  {
+   "crypto_id": 40809,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 193,
+   "symbol": "CASHCAT",
+   "volume_usd": 32621083.19725799
+  },
+  {
+   "crypto_id": 40229,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 194,
+   "symbol": "UVXY",
+   "volume_usd": 32423154.553736065
+  },
+  {
+   "crypto_id": 35702,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 195,
+   "symbol": "NIL",
+   "volume_usd": 31807323.161315076
+  },
+  {
+   "crypto_id": 30495,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 196,
+   "symbol": "MON",
+   "volume_usd": 31611029.982794512
+  },
+  {
+   "crypto_id": 36296,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 197,
+   "symbol": "BANK",
+   "volume_usd": 30869667.76381716
+  },
+  {
+   "crypto_id": 9481,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 198,
+   "symbol": "PENDLE",
+   "volume_usd": 30662109.049168516
+  },
+  {
+   "crypto_id": 11419,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 199,
+   "symbol": "GRAM",
+   "volume_usd": 30433049.31070684
+  },
+  {
+   "crypto_id": 39035,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 200,
+   "symbol": "ZKP",
+   "volume_usd": 29930181.194288682
+  },
+  {
+   "crypto_id": 42356,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 201,
+   "symbol": "MOONSHOT",
+   "volume_usd": 29827493.26728566
+  },
+  {
+   "crypto_id": 20314,
+   "exchanges": 8,
+   "markets": 8,
+   "rank": 202,
+   "symbol": "LUNA",
+   "volume_usd": 29803250.71927705
+  },
+  {
+   "crypto_id": 41072,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 203,
+   "symbol": "SKDD",
+   "volume_usd": 29546200.894336972
+  },
+  {
+   "crypto_id": 24091,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 204,
+   "symbol": "ZK",
+   "volume_usd": 29187927.94296176
+  },
+  {
+   "crypto_id": 38356,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 205,
+   "symbol": "FOGO",
+   "volume_usd": 28951303.948327433
   },
   {
    "crypto_id": 29870,
    "exchanges": 23,
    "markets": 25,
-   "rank": 275,
+   "rank": 206,
    "symbol": "BOME",
-   "volume_usd": 21743519.160428878
+   "volume_usd": 28788705.16013208
   },
   {
-   "crypto_id": 38967,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 276,
-   "symbol": "RAVE",
-   "volume_usd": 21582868.838416465
-  },
-  {
-   "crypto_id": 43002,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 277,
-   "symbol": "NVD",
-   "volume_usd": 21543069.15783416
-  },
-  {
-   "crypto_id": 38035,
-   "exchanges": 2,
-   "markets": 2,
-   "rank": 278,
-   "symbol": "INTCON",
-   "volume_usd": 21292343.00641172
-  },
-  {
-   "crypto_id": 21585,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 279,
-   "symbol": "SAFE",
-   "volume_usd": 21262015.25477557
-  },
-  {
-   "crypto_id": 24647,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 280,
-   "symbol": "BERA",
-   "volume_usd": 21184847.53151716
-  },
-  {
-   "crypto_id": 34125,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 281,
-   "symbol": "CHILLGUY",
-   "volume_usd": 21060841.704349868
-  },
-  {
-   "crypto_id": 7186,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 282,
-   "symbol": "CAKE",
-   "volume_usd": 20911880.282771077
-  },
-  {
-   "crypto_id": 38371,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 283,
-   "symbol": "ZKC",
-   "volume_usd": 20897309.457463842
-  },
-  {
-   "crypto_id": 23121,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 284,
-   "symbol": "BLUR",
-   "volume_usd": 20848517.725556437
-  },
-  {
-   "crypto_id": 32684,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 285,
-   "symbol": "S",
-   "volume_usd": 20652815.65660529
-  },
-  {
-   "crypto_id": 36769,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 286,
-   "symbol": "BULLA",
-   "volume_usd": 20354268.31065914
-  },
-  {
-   "crypto_id": 37004,
-   "exchanges": 1,
-   "markets": 2,
-   "rank": 287,
-   "symbol": "TSLAX",
-   "volume_usd": 20252919.813332703
-  },
-  {
-   "crypto_id": 10603,
+   "crypto_id": 39379,
    "exchanges": 15,
    "markets": 15,
-   "rank": 288,
-   "symbol": "IMX",
-   "volume_usd": 20188625.415663965
+   "rank": 207,
+   "symbol": "GWEI",
+   "volume_usd": 27569697.265670415
   },
   {
-   "crypto_id": 40678,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 289,
-   "symbol": "KSTR",
-   "volume_usd": 20155477.8808913
+   "crypto_id": 4847,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 208,
+   "symbol": "STX",
+   "volume_usd": 27363003.386099335
   },
   {
-   "crypto_id": 14806,
+   "crypto_id": 38092,
+   "exchanges": 2,
+   "markets": 2,
+   "rank": 209,
+   "symbol": "MSTRON",
+   "volume_usd": 27276827.74551796
+  },
+  {
+   "crypto_id": 38634,
    "exchanges": 16,
    "markets": 16,
-   "rank": 290,
-   "symbol": "PEOPLE",
-   "volume_usd": 20010655.791142233
+   "rank": 210,
+   "symbol": "CLO",
+   "volume_usd": 26897623.642432176
   },
   {
-   "crypto_id": 39159,
+   "crypto_id": 40064,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 211,
+   "symbol": "BE",
+   "volume_usd": 26739056.74833836
+  },
+  {
+   "crypto_id": 28177,
+   "exchanges": 23,
+   "markets": 23,
+   "rank": 212,
+   "symbol": "PYTH",
+   "volume_usd": 26601023.57207197
+  },
+  {
+   "crypto_id": 28674,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 213,
+   "symbol": "ACE",
+   "volume_usd": 26529051.152650446
+  },
+  {
+   "crypto_id": 6210,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 214,
+   "symbol": "SAND",
+   "volume_usd": 26407346.808705237
+  },
+  {
+   "crypto_id": 34104,
    "exchanges": 19,
    "markets": 19,
-   "rank": 291,
-   "symbol": "BREV",
-   "volume_usd": 19984201.75827619
+   "rank": 215,
+   "symbol": "MORPHO",
+   "volume_usd": 26312011.39272985
   },
   {
-   "crypto_id": 33439,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 292,
-   "symbol": "LUMIA",
-   "volume_usd": 19977114.82625516
+   "crypto_id": 39948,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 216,
+   "symbol": "RKLB",
+   "volume_usd": 26299660.58621341
+  },
+  {
+   "crypto_id": 38056,
+   "exchanges": 1,
+   "markets": 1,
+   "rank": 217,
+   "symbol": "CRCLON",
+   "volume_usd": 26069798.74007233
+  },
+  {
+   "crypto_id": 4948,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 218,
+   "symbol": "CKB",
+   "volume_usd": 25967554.969061494
   },
   {
    "crypto_id": 19765,
    "exchanges": 16,
    "markets": 16,
-   "rank": 293,
+   "rank": 219,
    "symbol": "BIRB",
-   "volume_usd": 19953473.417573713
+   "volume_usd": 25958587.98308788
   },
   {
-   "crypto_id": 39486,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 294,
-   "symbol": "BABA",
-   "volume_usd": 19858740.378882796
+   "crypto_id": 16193,
+   "exchanges": 3,
+   "markets": 3,
+   "rank": 220,
+   "symbol": "PI",
+   "volume_usd": 25839943.236750938
   },
   {
-   "crypto_id": 38868,
+   "crypto_id": 36542,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 221,
+   "symbol": "SOON",
+   "volume_usd": 25726253.488327097
+  },
+  {
+   "crypto_id": 38828,
    "exchanges": 17,
    "markets": 17,
-   "rank": 295,
-   "symbol": "SENT",
-   "volume_usd": 19717387.602990866
+   "rank": 222,
+   "symbol": "KITE",
+   "volume_usd": 25679729.194475178
+  },
+  {
+   "crypto_id": 39064,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 223,
+   "symbol": "NIGHT",
+   "volume_usd": 25371707.071578853
+  },
+  {
+   "crypto_id": 38837,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 224,
+   "symbol": "BEAT",
+   "volume_usd": 25365156.1407656
+  },
+  {
+   "crypto_id": 38014,
+   "exchanges": 1,
+   "markets": 2,
+   "rank": 225,
+   "symbol": "MUON",
+   "volume_usd": 25163603.782406688
+  },
+  {
+   "crypto_id": 28301,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 226,
+   "symbol": "MEME",
+   "volume_usd": 24548564.6705324
+  },
+  {
+   "crypto_id": 39503,
+   "exchanges": 5,
+   "markets": 5,
+   "rank": 227,
+   "symbol": "005930",
+   "volume_usd": 24544969.49579974
+  },
+  {
+   "crypto_id": 23095,
+   "exchanges": 14,
+   "markets": 15,
+   "rank": 228,
+   "symbol": "BONK",
+   "volume_usd": 24377936.579489168
+  },
+  {
+   "crypto_id": 38093,
+   "exchanges": 1,
+   "markets": 1,
+   "rank": 229,
+   "symbol": "NVDAON",
+   "volume_usd": 24025087.88551804
+  },
+  {
+   "crypto_id": 36775,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 230,
+   "symbol": "IDOL",
+   "volume_usd": 23406271.954409756
+  },
+  {
+   "crypto_id": 40974,
+   "exchanges": 18,
+   "markets": 19,
+   "rank": 231,
+   "symbol": "UNITREE",
+   "volume_usd": 23317086.615620878
+  },
+  {
+   "crypto_id": 33223,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 232,
+   "symbol": "LAB",
+   "volume_usd": 23290793.706207104
+  },
+  {
+   "crypto_id": 28541,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 233,
+   "symbol": "JTO",
+   "volume_usd": 23213371.536282998
+  },
+  {
+   "crypto_id": 41071,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 234,
+   "symbol": "SKUU",
+   "volume_usd": 23144647.987555068
+  },
+  {
+   "crypto_id": 38863,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 235,
+   "symbol": "TRUST",
+   "volume_usd": 22921343.71496588
+  },
+  {
+   "crypto_id": 39990,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 236,
+   "symbol": "WDC",
+   "volume_usd": 22731636.01959751
+  },
+  {
+   "crypto_id": 38127,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 237,
+   "symbol": "AKE",
+   "volume_usd": 22487500.28121124
+  },
+  {
+   "crypto_id": 28081,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 238,
+   "symbol": "SPX",
+   "volume_usd": 22479967.19238745
+  },
+  {
+   "crypto_id": 38651,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 239,
+   "symbol": "YB",
+   "volume_usd": 22092212.513376623
+  },
+  {
+   "crypto_id": 39505,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 240,
+   "symbol": "COST",
+   "volume_usd": 22034249.369106755
+  },
+  {
+   "crypto_id": 39611,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 241,
+   "symbol": "MANTRA",
+   "volume_usd": 21955001.017540112
+  },
+  {
+   "crypto_id": 39812,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 242,
+   "symbol": "BASED",
+   "volume_usd": 21720897.882500857
+  },
+  {
+   "crypto_id": 38353,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 243,
+   "symbol": "MET",
+   "volume_usd": 21652921.432971876
   },
   {
    "crypto_id": 25114,
    "exchanges": 10,
    "markets": 10,
-   "rank": 296,
+   "rank": 244,
    "symbol": "CETUS",
-   "volume_usd": 19676211.47543394
+   "volume_usd": 21107818.03965147
   },
   {
-   "crypto_id": 36319,
-   "exchanges": 8,
-   "markets": 8,
-   "rank": 297,
-   "symbol": "AIOT",
-   "volume_usd": 19480370.56254379
+   "crypto_id": 35364,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 245,
+   "symbol": "PLUME",
+   "volume_usd": 20634319.965881016
   },
   {
-   "crypto_id": 40807,
+   "crypto_id": 35763,
+   "exchanges": 18,
+   "markets": 20,
+   "rank": 246,
+   "symbol": "KAITO",
+   "volume_usd": 20586183.782140467
+  },
+  {
+   "crypto_id": 39931,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 247,
+   "symbol": "CBRS",
+   "volume_usd": 20475517.532237608
+  },
+  {
+   "crypto_id": 5066,
+   "exchanges": 5,
+   "markets": 5,
+   "rank": 248,
+   "symbol": "MON",
+   "volume_usd": 20057841.209350202
+  },
+  {
+   "crypto_id": 42011,
+   "exchanges": 5,
+   "markets": 5,
+   "rank": 249,
+   "symbol": "CNPY",
+   "volume_usd": 19998138.71661429
+  },
+  {
+   "crypto_id": 1698,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 250,
+   "symbol": "ZEN",
+   "volume_usd": 19645439.809900723
+  },
+  {
+   "crypto_id": 40825,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 251,
+   "symbol": "INTW",
+   "volume_usd": 19365966.12303466
+  },
+  {
+   "crypto_id": 39800,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 252,
+   "symbol": "OPG",
+   "volume_usd": 19216211.08502879
+  },
+  {
+   "crypto_id": 35892,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 253,
+   "symbol": "TUT",
+   "volume_usd": 19109287.565140814
+  },
+  {
+   "crypto_id": 30449,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 254,
+   "symbol": "TNSR",
+   "volume_usd": 19021440.03488272
+  },
+  {
+   "crypto_id": 38868,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 255,
+   "symbol": "SENT",
+   "volume_usd": 18948393.180801917
+  },
+  {
+   "crypto_id": 30746,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 256,
+   "symbol": "BB",
+   "volume_usd": 18730861.84352437
+  },
+  {
+   "crypto_id": 43002,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 257,
+   "symbol": "NVD",
+   "volume_usd": 18614094.994257305
+  },
+  {
+   "crypto_id": 7186,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 258,
+   "symbol": "CAKE",
+   "volume_usd": 18567869.494753536
+  },
+  {
+   "crypto_id": 40067,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 259,
+   "symbol": "AAOI",
+   "volume_usd": 18386268.71288496
+  },
+  {
+   "crypto_id": 39841,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 260,
+   "symbol": "GENIUS",
+   "volume_usd": 18348273.82835767
+  },
+  {
+   "crypto_id": 38757,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 261,
+   "symbol": "AT",
+   "volume_usd": 18229773.46092889
+  },
+  {
+   "crypto_id": 32809,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 262,
+   "symbol": "ORDER",
+   "volume_usd": 18005515.044822287
+  },
+  {
+   "crypto_id": 13631,
    "exchanges": 16,
    "markets": 16,
+   "rank": 263,
+   "symbol": "MANTA",
+   "volume_usd": 17938256.06525173
+  },
+  {
+   "crypto_id": 7737,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 264,
+   "symbol": "API3",
+   "volume_usd": 17844686.60268574
+  },
+  {
+   "crypto_id": 42642,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 265,
+   "symbol": "PREDICT",
+   "volume_usd": 17831275.08432373
+  },
+  {
+   "crypto_id": 32195,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 266,
+   "symbol": "HMSTR",
+   "volume_usd": 17713455.93963159
+  },
+  {
+   "crypto_id": 39159,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 267,
+   "symbol": "BREV",
+   "volume_usd": 17567819.532256484
+  },
+  {
+   "crypto_id": 38470,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 268,
+   "symbol": "GIGGLE",
+   "volume_usd": 17544028.609142
+  },
+  {
+   "crypto_id": 39595,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 269,
+   "symbol": "ROBO",
+   "volume_usd": 17415838.00601238
+  },
+  {
+   "crypto_id": 30843,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 270,
+   "symbol": "REZ",
+   "volume_usd": 17311455.273127757
+  },
+  {
+   "crypto_id": 39995,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 271,
+   "symbol": "COHR",
+   "volume_usd": 17249733.54366943
+  },
+  {
+   "crypto_id": 40088,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 272,
+   "symbol": "DELL",
+   "volume_usd": 17192421.05136302
+  },
+  {
+   "crypto_id": 38770,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 273,
+   "symbol": "MEGA",
+   "volume_usd": 17091282.43947245
+  },
+  {
+   "crypto_id": 8526,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 274,
+   "symbol": "RAY",
+   "volume_usd": 17049338.98654775
+  },
+  {
+   "crypto_id": 3640,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 275,
+   "symbol": "LPT",
+   "volume_usd": 17039826.54838414
+  },
+  {
+   "crypto_id": 43003,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 276,
+   "symbol": "ANDD",
+   "volume_usd": 16902141.44158795
+  },
+  {
+   "crypto_id": 37041,
+   "exchanges": 1,
+   "markets": 2,
+   "rank": 277,
+   "symbol": "HOODX",
+   "volume_usd": 16711487.16326942
+  },
+  {
+   "crypto_id": 39479,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 278,
+   "symbol": "NFLX",
+   "volume_usd": 16654489.46641389
+  },
+  {
+   "crypto_id": 40814,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 279,
+   "symbol": "GRVT",
+   "volume_usd": 16518197.473168664
+  },
+  {
+   "crypto_id": 39486,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 280,
+   "symbol": "BABA",
+   "volume_usd": 16475564.74812487
+  },
+  {
+   "crypto_id": 42323,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 281,
+   "symbol": "CYPH",
+   "volume_usd": 16456197.242664268
+  },
+  {
+   "crypto_id": 42700,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 282,
+   "symbol": "MELI",
+   "volume_usd": 16291392.57524766
+  },
+  {
+   "crypto_id": 9640,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 283,
+   "symbol": "METIS",
+   "volume_usd": 16284008.025052229
+  },
+  {
+   "crypto_id": 33093,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 284,
+   "symbol": "MOODENG",
+   "volume_usd": 16235927.079289269
+  },
+  {
+   "crypto_id": 38967,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 285,
+   "symbol": "RAVE",
+   "volume_usd": 16194428.2385576
+  },
+  {
+   "crypto_id": 39677,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 286,
+   "symbol": "ASML",
+   "volume_usd": 16140665.804147158
+  },
+  {
+   "crypto_id": 33439,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 287,
+   "symbol": "LUMIA",
+   "volume_usd": 16005011.941179061
+  },
+  {
+   "crypto_id": 33280,
+   "exchanges": 6,
+   "markets": 6,
+   "rank": 288,
+   "symbol": "CHEEMS",
+   "volume_usd": 15944788.27374975
+  },
+  {
+   "crypto_id": 14783,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 289,
+   "symbol": "MAGIC",
+   "volume_usd": 15942635.464648912
+  },
+  {
+   "crypto_id": 39170,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 290,
+   "symbol": "COLLECT",
+   "volume_usd": 15924703.60324287
+  },
+  {
+   "crypto_id": 41778,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 291,
+   "symbol": "ZHONGJI",
+   "volume_usd": 15914177.405945528
+  },
+  {
+   "crypto_id": 32684,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 292,
+   "symbol": "S",
+   "volume_usd": 15837602.96131699
+  },
+  {
+   "crypto_id": 38408,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 293,
+   "symbol": "BARD",
+   "volume_usd": 15820617.262655543
+  },
+  {
+   "crypto_id": 34125,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 294,
+   "symbol": "CHILLGUY",
+   "volume_usd": 15809456.56693538
+  },
+  {
+   "crypto_id": 39514,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 295,
+   "symbol": "USAR",
+   "volume_usd": 15652156.525503682
+  },
+  {
+   "crypto_id": 38094,
+   "exchanges": 2,
+   "markets": 2,
+   "rank": 296,
+   "symbol": "QQQON",
+   "volume_usd": 15603069.97471711
+  },
+  {
+   "crypto_id": 2577,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 297,
+   "symbol": "RVN",
+   "volume_usd": 15539916.686304381
+  },
+  {
+   "crypto_id": 6953,
+   "exchanges": 6,
+   "markets": 6,
    "rank": 298,
-   "symbol": "SHAZ",
-   "volume_usd": 19431302.096686956
+   "symbol": "FRAX",
+   "volume_usd": 15489329.075845422
   },
   {
    "crypto_id": 6138,
@@ -2390,1159 +2390,1159 @@
    "markets": 13,
    "rank": 299,
    "symbol": "DIA",
-   "volume_usd": 19391817.325770833
-  },
-  {
-   "crypto_id": 36542,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 300,
-   "symbol": "SOON",
-   "volume_usd": 19270861.86109024
-  },
-  {
-   "crypto_id": 3945,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 301,
-   "symbol": "ONE",
-   "volume_usd": 19147434.863354716
-  },
-  {
-   "crypto_id": 30712,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 302,
-   "symbol": "MERL",
-   "volume_usd": 19025713.16362056
-  },
-  {
-   "crypto_id": 42377,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 303,
-   "symbol": "CRML",
-   "volume_usd": 19016205.00829629
-  },
-  {
-   "crypto_id": 42356,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 304,
-   "symbol": "MOONSHOT",
-   "volume_usd": 18960522.673276167
-  },
-  {
-   "crypto_id": 38908,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 305,
-   "symbol": "ALLO",
-   "volume_usd": 18921444.16611891
-  },
-  {
-   "crypto_id": 37044,
-   "exchanges": 4,
-   "markets": 4,
-   "rank": 306,
-   "symbol": "TQQQX",
-   "volume_usd": 18850456.779359102
-  },
-  {
-   "crypto_id": 40531,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 307,
-   "symbol": "CAP",
-   "volume_usd": 18733435.98354661
-  },
-  {
-   "crypto_id": 39970,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 308,
-   "symbol": "ARX",
-   "volume_usd": 18725879.075361233
-  },
-  {
-   "crypto_id": 13631,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 309,
-   "symbol": "MANTA",
-   "volume_usd": 18501150.36131626
-  },
-  {
-   "crypto_id": 41949,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 310,
-   "symbol": "IONQ",
-   "volume_usd": 18484111.52201228
-  },
-  {
-   "crypto_id": 33824,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 311,
-   "symbol": "SYRUP",
-   "volume_usd": 18299685.35416669
-  },
-  {
-   "crypto_id": 39629,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 312,
-   "symbol": "APP",
-   "volume_usd": 18240456.12172126
-  },
-  {
-   "crypto_id": 38470,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 313,
-   "symbol": "GIGGLE",
-   "volume_usd": 18194672.80538288
-  },
-  {
-   "crypto_id": 38770,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 314,
-   "symbol": "MEGA",
-   "volume_usd": 18068591.009007324
-  },
-  {
-   "crypto_id": 21296,
-   "exchanges": 8,
-   "markets": 8,
-   "rank": 315,
-   "symbol": "ETHW",
-   "volume_usd": 17989548.412834924
-  },
-  {
-   "crypto_id": 40557,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 316,
-   "symbol": "STRC",
-   "volume_usd": 17979463.7491714
-  },
-  {
-   "crypto_id": 35763,
-   "exchanges": 18,
-   "markets": 20,
-   "rank": 317,
-   "symbol": "KAITO",
-   "volume_usd": 17925050.80168238
-  },
-  {
-   "crypto_id": 21846,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 318,
-   "symbol": "ID",
-   "volume_usd": 17816368.41924394
-  },
-  {
-   "crypto_id": 41771,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 319,
-   "symbol": "NET",
-   "volume_usd": 17800682.67149892
-  },
-  {
-   "crypto_id": 8526,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 320,
-   "symbol": "RAY",
-   "volume_usd": 17767134.60005334
-  },
-  {
-   "crypto_id": 33038,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 321,
-   "symbol": "SKY",
-   "volume_usd": 17702727.180467308
-  },
-  {
-   "crypto_id": 33223,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 322,
-   "symbol": "LAB",
-   "volume_usd": 17553700.108908214
-  },
-  {
-   "crypto_id": 38001,
-   "exchanges": 2,
-   "markets": 2,
-   "rank": 323,
-   "symbol": "GOOGLON",
-   "volume_usd": 17503331.228664592
-  },
-  {
-   "crypto_id": 35364,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 324,
-   "symbol": "PLUME",
-   "volume_usd": 17192595.388003122
-  },
-  {
-   "crypto_id": 40814,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 325,
-   "symbol": "GRVT",
-   "volume_usd": 17036721.445629507
-  },
-  {
-   "crypto_id": 9640,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 326,
-   "symbol": "METIS",
-   "volume_usd": 16867145.675393395
-  },
-  {
-   "crypto_id": 28850,
-   "exchanges": 22,
-   "markets": 22,
-   "rank": 327,
-   "symbol": "NOT",
-   "volume_usd": 16709313.776415797
-  },
-  {
-   "crypto_id": 40016,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 328,
-   "symbol": "BRKB",
-   "volume_usd": 16563879.76446937
-  },
-  {
-   "crypto_id": 17799,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 329,
-   "symbol": "AXL",
-   "volume_usd": 16468740.65485729
-  },
-  {
-   "crypto_id": 1376,
-   "exchanges": 17,
-   "markets": 19,
-   "rank": 330,
-   "symbol": "NEO",
-   "volume_usd": 16461980.9313834
-  },
-  {
-   "crypto_id": 39545,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 331,
-   "symbol": "BILL",
-   "volume_usd": 16255068.470060209
-  },
-  {
-   "crypto_id": 39841,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 332,
-   "symbol": "GENIUS",
-   "volume_usd": 16178682.04790743
-  },
-  {
-   "crypto_id": 6748,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 333,
-   "symbol": "CFG",
-   "volume_usd": 16060511.76515495
-  },
-  {
-   "crypto_id": 3077,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 334,
-   "symbol": "VET",
-   "volume_usd": 16019536.644489251
-  },
-  {
-   "crypto_id": 6758,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 335,
-   "symbol": "SUSHI",
-   "volume_usd": 15816554.91636724
-  },
-  {
-   "crypto_id": 37534,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 336,
-   "symbol": "PLAY",
-   "volume_usd": 15445481.393713582
-  },
-  {
-   "crypto_id": 39379,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 337,
-   "symbol": "GWEI",
-   "volume_usd": 15444430.242812518
-  },
-  {
-   "crypto_id": 32197,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 338,
-   "symbol": "ME",
-   "volume_usd": 15181599.399801902
-  },
-  {
-   "crypto_id": 40035,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 339,
-   "symbol": "GEV",
-   "volume_usd": 15070020.54214265
-  },
-  {
-   "crypto_id": 38178,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 340,
-   "symbol": "TRUTH",
-   "volume_usd": 14994187.26107497
-  },
-  {
-   "crypto_id": 38339,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 341,
-   "symbol": "UB",
-   "volume_usd": 14978837.283814412
-  },
-  {
-   "crypto_id": 38978,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 342,
-   "symbol": "IRYS",
-   "volume_usd": 14949330.41049791
-  },
-  {
-   "crypto_id": 10688,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 343,
-   "symbol": "YGG",
-   "volume_usd": 14948052.61921252
-  },
-  {
-   "crypto_id": 39595,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 344,
-   "symbol": "ROBO",
-   "volume_usd": 14915717.50362867
-  },
-  {
-   "crypto_id": 2132,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 345,
-   "symbol": "POWR",
-   "volume_usd": 14908500.0343025
-  },
-  {
-   "crypto_id": 32966,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 346,
-   "symbol": "CATI",
-   "volume_usd": 14862712.712812848
-  },
-  {
-   "crypto_id": 42642,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 347,
-   "symbol": "PREDICT",
-   "volume_usd": 14814705.389217546
-  },
-  {
-   "crypto_id": 42766,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 348,
-   "symbol": "SOXX",
-   "volume_usd": 14797190.36200112
-  },
-  {
-   "crypto_id": 1586,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 349,
-   "symbol": "ARK",
-   "volume_usd": 14724495.010692399
-  },
-  {
-   "crypto_id": 40694,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 350,
-   "symbol": "SPY",
-   "volume_usd": 14691809.9461031
-  },
-  {
-   "crypto_id": 23254,
-   "exchanges": 8,
-   "markets": 8,
-   "rank": 351,
-   "symbol": "CORE",
-   "volume_usd": 14635134.2493998
-  },
-  {
-   "crypto_id": 11165,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 352,
-   "symbol": "ORCA",
-   "volume_usd": 14439534.719020221
-  },
-  {
-   "crypto_id": 38356,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 353,
-   "symbol": "FOGO",
-   "volume_usd": 14385648.07903617
-  },
-  {
-   "crypto_id": 40116,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 354,
-   "symbol": "CRM",
-   "volume_usd": 14352090.61943081
-  },
-  {
-   "crypto_id": 36671,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 355,
-   "symbol": "SAHARA",
-   "volume_usd": 14276128.17877643
-  },
-  {
-   "crypto_id": 38569,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 356,
-   "symbol": "APR",
-   "volume_usd": 14054814.43737775
-  },
-  {
-   "crypto_id": 35600,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 357,
-   "symbol": "SIGN",
-   "volume_usd": 14032287.85391704
-  },
-  {
-   "crypto_id": 6892,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 358,
-   "symbol": "EGLD",
-   "volume_usd": 13710847.13655538
+   "volume_usd": 15442107.3844756
   },
   {
    "crypto_id": 18876,
    "exchanges": 18,
    "markets": 18,
-   "rank": 359,
+   "rank": 300,
    "symbol": "APE",
-   "volume_usd": 13698148.407118833
+   "volume_usd": 15434342.53895399
   },
   {
-   "crypto_id": 39998,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 360,
-   "symbol": "DIS",
-   "volume_usd": 13684237.669161294
+   "crypto_id": 28850,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 301,
+   "symbol": "NOT",
+   "volume_usd": 15431075.196308013
   },
   {
-   "crypto_id": 36775,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 361,
-   "symbol": "IDOL",
-   "volume_usd": 13403261.45773647
-  },
-  {
-   "crypto_id": 1732,
+   "crypto_id": 39485,
    "exchanges": 17,
    "markets": 17,
-   "rank": 362,
-   "symbol": "NMR",
-   "volume_usd": 13394798.2873531
+   "rank": 302,
+   "symbol": "OPENAI",
+   "volume_usd": 15387609.5660193
+  },
+  {
+   "crypto_id": 40016,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 303,
+   "symbol": "BRKB",
+   "volume_usd": 15345804.489036169
   },
   {
    "crypto_id": 38337,
    "exchanges": 18,
    "markets": 18,
-   "rank": 363,
+   "rank": 304,
    "symbol": "0G",
-   "volume_usd": 13305731.412468808
+   "volume_usd": 15344721.276731808
   },
   {
-   "crypto_id": 6841,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 364,
-   "symbol": "PHA",
-   "volume_usd": 13178177.052835738
-  },
-  {
-   "crypto_id": 38909,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 365,
-   "symbol": "JCT",
-   "volume_usd": 12973024.461451733
-  },
-  {
-   "crypto_id": 39509,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 366,
-   "symbol": "LLY",
-   "volume_usd": 12780846.7559605
-  },
-  {
-   "crypto_id": 42900,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 367,
-   "symbol": "AMDL",
-   "volume_usd": 12700467.553107232
-  },
-  {
-   "crypto_id": 40047,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 368,
-   "symbol": "SLX",
-   "volume_usd": 12617276.452174503
-  },
-  {
-   "crypto_id": 24781,
+   "crypto_id": 40559,
    "exchanges": 17,
    "markets": 17,
-   "rank": 369,
-   "symbol": "CYBER",
-   "volume_usd": 12525116.707106693
+   "rank": 305,
+   "symbol": "MVLL",
+   "volume_usd": 15331873.59157349
   },
   {
-   "crypto_id": 38769,
+   "crypto_id": 39545,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 306,
+   "symbol": "BILL",
+   "volume_usd": 15262786.497010319
+  },
+  {
+   "crypto_id": 21296,
+   "exchanges": 8,
+   "markets": 8,
+   "rank": 307,
+   "symbol": "ETHW",
+   "volume_usd": 15248416.815354599
+  },
+  {
+   "crypto_id": 3077,
    "exchanges": 17,
    "markets": 17,
-   "rank": 370,
-   "symbol": "KAT",
-   "volume_usd": 12516904.46018051
+   "rank": 308,
+   "symbol": "VET",
+   "volume_usd": 15208544.31299721
   },
   {
-   "crypto_id": 38750,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 371,
-   "symbol": "ON",
-   "volume_usd": 12413460.267881522
-  },
-  {
-   "crypto_id": 40982,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 372,
-   "symbol": "KO",
-   "volume_usd": 12353728.827586947
-  },
-  {
-   "crypto_id": 40010,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 373,
-   "symbol": "GLW",
-   "volume_usd": 12322414.46979115
-  },
-  {
-   "crypto_id": 40548,
+   "crypto_id": 1586,
    "exchanges": 14,
    "markets": 14,
-   "rank": 374,
-   "symbol": "KLAC",
-   "volume_usd": 12318881.91150619
+   "rank": 309,
+   "symbol": "ARK",
+   "volume_usd": 15100706.515551388
   },
   {
-   "crypto_id": 40015,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 375,
-   "symbol": "WMT",
-   "volume_usd": 12310683.239933018
-  },
-  {
-   "crypto_id": 39564,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 376,
-   "symbol": "OPN",
-   "volume_usd": 12234805.099363709
-  },
-  {
-   "crypto_id": 5999,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 377,
-   "symbol": "XT",
-   "volume_usd": 12167956.35438233
-  },
-  {
-   "crypto_id": 2943,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 378,
-   "symbol": "RPL",
-   "volume_usd": 12068258.169834102
-  },
-  {
-   "crypto_id": 10804,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 379,
-   "symbol": "FLOKI",
-   "volume_usd": 12051235.822389591
-  },
-  {
-   "crypto_id": 42253,
+   "crypto_id": 33038,
    "exchanges": 18,
    "markets": 18,
-   "rank": 380,
-   "symbol": "CT",
-   "volume_usd": 12046791.225984862
-  },
-  {
-   "crypto_id": 40147,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 381,
-   "symbol": "SOXLX",
-   "volume_usd": 11964296.5458802
-  },
-  {
-   "crypto_id": 38889,
-   "exchanges": 20,
-   "markets": 20,
-   "rank": 382,
-   "symbol": "BSB",
-   "volume_usd": 11963586.83899234
-  },
-  {
-   "crypto_id": 39548,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 383,
-   "symbol": "ESP",
-   "volume_usd": 11891616.38576792
-  },
-  {
-   "crypto_id": 32452,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 384,
-   "symbol": "MOVE",
-   "volume_usd": 11745187.701503042
-  },
-  {
-   "crypto_id": 41912,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 385,
-   "symbol": "DGAI",
-   "volume_usd": 11700993.475341091
-  },
-  {
-   "crypto_id": 36922,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 386,
-   "symbol": "H",
-   "volume_usd": 11680102.75575789
-  },
-  {
-   "crypto_id": 38236,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 387,
-   "symbol": "Q",
-   "volume_usd": 11627516.0147493
-  },
-  {
-   "crypto_id": 1966,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 388,
-   "symbol": "MANA",
-   "volume_usd": 11624641.437234562
-  },
-  {
-   "crypto_id": 4120,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 389,
-   "symbol": "PROM",
-   "volume_usd": 11600189.37442908
-  },
-  {
-   "crypto_id": 39634,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 390,
-   "symbol": "IBM",
-   "volume_usd": 11211028.16212003
+   "rank": 310,
+   "symbol": "SKY",
+   "volume_usd": 15026571.10167298
   },
   {
    "crypto_id": 1455,
    "exchanges": 14,
    "markets": 14,
-   "rank": 391,
+   "rank": 311,
    "symbol": "GLM",
-   "volume_usd": 11165603.18677604
+   "volume_usd": 14971001.2729899
   },
   {
-   "crypto_id": 39498,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 392,
-   "symbol": "SMH",
-   "volume_usd": 11162088.64718903
-  },
-  {
-   "crypto_id": 38117,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 393,
-   "symbol": "SAPIEN",
-   "volume_usd": 11156258.8891358
-  },
-  {
-   "crypto_id": 35892,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 394,
-   "symbol": "TUT",
-   "volume_usd": 11136334.13582067
-  },
-  {
-   "crypto_id": 40003,
-   "exchanges": 9,
-   "markets": 9,
-   "rank": 395,
-   "symbol": "PURR",
-   "volume_usd": 11020793.02390524
-  },
-  {
-   "crypto_id": 37338,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 396,
-   "symbol": "TAC",
-   "volume_usd": 10961189.41363266
-  },
-  {
-   "crypto_id": 30843,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 397,
-   "symbol": "REZ",
-   "volume_usd": 10896200.957512708
-  },
-  {
-   "crypto_id": 39631,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 398,
-   "symbol": "CSCO",
-   "volume_usd": 10802761.924226908
-  },
-  {
-   "crypto_id": 1720,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 399,
-   "symbol": "IOTA",
-   "volume_usd": 10786783.991636671
-  },
-  {
-   "crypto_id": 37340,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 400,
-   "symbol": "C",
-   "volume_usd": 10771355.84096893
-  },
-  {
-   "crypto_id": 39387,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 401,
-   "symbol": "ELSA",
-   "volume_usd": 10761286.99390391
-  },
-  {
-   "crypto_id": 35053,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 402,
-   "symbol": "PIPPIN",
-   "volume_usd": 10750674.64102933
-  },
-  {
-   "crypto_id": 38102,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 403,
-   "symbol": "ARIA",
-   "volume_usd": 10746934.20310152
-  },
-  {
-   "crypto_id": 2011,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 404,
-   "symbol": "XTZ",
-   "volume_usd": 10628166.37208239
-  },
-  {
-   "crypto_id": 36576,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 405,
-   "symbol": "HUMA",
-   "volume_usd": 10589448.83702083
-  },
-  {
-   "crypto_id": 29335,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 406,
-   "symbol": "PIXEL",
-   "volume_usd": 10587659.444959989
-  },
-  {
-   "crypto_id": 36410,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 407,
-   "symbol": "MYX",
-   "volume_usd": 10566858.612597689
-  },
-  {
-   "crypto_id": 38668,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 408,
-   "symbol": "ENSO",
-   "volume_usd": 10558050.80181602
-  },
-  {
-   "crypto_id": 39611,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 409,
-   "symbol": "MANTRA",
-   "volume_usd": 10533610.012187
-  },
-  {
-   "crypto_id": 29555,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 410,
-   "symbol": "PORTAL",
-   "volume_usd": 10526644.3323474
-  },
-  {
-   "crypto_id": 5309,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 411,
-   "symbol": "OG",
-   "volume_usd": 10434053.59571724
-  },
-  {
-   "crypto_id": 14280,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 412,
-   "symbol": "EUL",
-   "volume_usd": 10418093.430685258
-  },
-  {
-   "crypto_id": 39377,
+   "crypto_id": 41947,
    "exchanges": 19,
    "markets": 19,
-   "rank": 413,
-   "symbol": "SKR",
-   "volume_usd": 10395148.31528242
+   "rank": 312,
+   "symbol": "NVDL",
+   "volume_usd": 14850567.133222178
   },
   {
-   "crypto_id": 7334,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 414,
-   "symbol": "CFX",
-   "volume_usd": 10378976.613891473
-  },
-  {
-   "crypto_id": 11289,
+   "crypto_id": 3945,
    "exchanges": 11,
    "markets": 11,
-   "rank": 415,
-   "symbol": "SPELL",
-   "volume_usd": 10365116.052987901
+   "rank": 313,
+   "symbol": "ONE",
+   "volume_usd": 14806683.289958011
   },
   {
-   "crypto_id": 1697,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 416,
-   "symbol": "BAT",
-   "volume_usd": 10327148.77839077
-  },
-  {
-   "crypto_id": 3029,
+   "crypto_id": 5488,
    "exchanges": 10,
    "markets": 10,
-   "rank": 417,
-   "symbol": "FLUX",
-   "volume_usd": 10259863.41425567
+   "rank": 314,
+   "symbol": "JST",
+   "volume_usd": 14762001.257922208
   },
   {
-   "crypto_id": 34083,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 418,
-   "symbol": "ZEREBRO",
-   "volume_usd": 10175617.20087718
-  },
-  {
-   "crypto_id": 32195,
+   "crypto_id": 32197,
    "exchanges": 14,
    "markets": 14,
-   "rank": 419,
-   "symbol": "HMSTR",
-   "volume_usd": 10175503.217089811
+   "rank": 315,
+   "symbol": "ME",
+   "volume_usd": 14745842.922556978
   },
   {
-   "crypto_id": 5692,
+   "crypto_id": 8290,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 316,
+   "symbol": "SUPER",
+   "volume_usd": 14702664.367014918
+  },
+  {
+   "crypto_id": 6758,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 317,
+   "symbol": "SUSHI",
+   "volume_usd": 14691864.49113775
+  },
+  {
+   "crypto_id": 1376,
+   "exchanges": 17,
+   "markets": 19,
+   "rank": 318,
+   "symbol": "NEO",
+   "volume_usd": 14647382.248822462
+  },
+  {
+   "crypto_id": 43004,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 319,
+   "symbol": "ANUU",
+   "volume_usd": 14590423.867158327
+  },
+  {
+   "crypto_id": 32452,
    "exchanges": 16,
    "markets": 16,
-   "rank": 420,
-   "symbol": "COMP",
-   "volume_usd": 10161852.426157057
+   "rank": 320,
+   "symbol": "MOVE",
+   "volume_usd": 14569013.021178488
+  },
+  {
+   "crypto_id": 24781,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 321,
+   "symbol": "CYBER",
+   "volume_usd": 14549964.92250572
+  },
+  {
+   "crypto_id": 10603,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 322,
+   "symbol": "IMX",
+   "volume_usd": 14432463.205879822
+  },
+  {
+   "crypto_id": 40982,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 323,
+   "symbol": "KO",
+   "volume_usd": 14386601.70250557
   },
   {
    "crypto_id": 6783,
    "exchanges": 16,
    "markets": 16,
-   "rank": 421,
+   "rank": 324,
    "symbol": "AXS",
-   "volume_usd": 10113266.216193488
+   "volume_usd": 14359823.55426762
   },
   {
-   "crypto_id": 32809,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 422,
-   "symbol": "ORDER",
-   "volume_usd": 10094058.623226939
-  },
-  {
-   "crypto_id": 40547,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 423,
-   "symbol": "LRCX",
-   "volume_usd": 10075518.28941719
-  },
-  {
-   "crypto_id": 3640,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 424,
-   "symbol": "LPT",
-   "volume_usd": 10045248.268327879
-  },
-  {
-   "crypto_id": 40911,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 425,
-   "symbol": "TMF",
-   "volume_usd": 9972145.72741873
-  },
-  {
-   "crypto_id": 40809,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 426,
-   "symbol": "CASHCAT",
-   "volume_usd": 9930114.308207989
-  },
-  {
-   "crypto_id": 13855,
+   "crypto_id": 38909,
    "exchanges": 18,
    "markets": 18,
-   "rank": 427,
-   "symbol": "ENS",
-   "volume_usd": 9929815.19466097
+   "rank": 325,
+   "symbol": "JCT",
+   "volume_usd": 14334382.30954281
   },
   {
-   "crypto_id": 40108,
+   "crypto_id": 6748,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 326,
+   "symbol": "CFG",
+   "volume_usd": 14318340.9266537
+  },
+  {
+   "crypto_id": 40686,
+   "exchanges": 1,
+   "markets": 1,
+   "rank": 327,
+   "symbol": "QQQ",
+   "volume_usd": 14278217.08304158
+  },
+  {
+   "crypto_id": 5692,
    "exchanges": 16,
    "markets": 16,
-   "rank": 428,
-   "symbol": "ASTS",
-   "volume_usd": 9906398.82726034
+   "rank": 328,
+   "symbol": "COMP",
+   "volume_usd": 14261101.11217649
   },
   {
-   "crypto_id": 21533,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 429,
-   "symbol": "LISTA",
-   "volume_usd": 9847973.755697189
+   "crypto_id": 42253,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 329,
+   "symbol": "CT",
+   "volume_usd": 14170919.65781274
   },
   {
-   "crypto_id": 5617,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 430,
-   "symbol": "UMA",
-   "volume_usd": 9831342.416570889
+   "crypto_id": 30712,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 330,
+   "symbol": "MERL",
+   "volume_usd": 14149960.086468408
   },
   {
-   "crypto_id": 32880,
+   "crypto_id": 38769,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 331,
+   "symbol": "KAT",
+   "volume_usd": 14149420.88481768
+  },
+  {
+   "crypto_id": 40543,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 332,
+   "symbol": "ZHIPU",
+   "volume_usd": 13995166.07462563
+  },
+  {
+   "crypto_id": 37637,
    "exchanges": 15,
    "markets": 15,
-   "rank": 431,
-   "symbol": "KAIA",
-   "volume_usd": 9819066.800040742
+   "rank": 333,
+   "symbol": "SOMI",
+   "volume_usd": 13945392.23044949
   },
   {
-   "crypto_id": 37430,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 432,
-   "symbol": "TA",
-   "volume_usd": 9753338.20656585
-  },
-  {
-   "crypto_id": 40951,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 433,
-   "symbol": "AGPU",
-   "volume_usd": 9707201.46304255
-  },
-  {
-   "crypto_id": 31278,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 434,
-   "symbol": "DRIFT",
-   "volume_usd": 9702984.42632848
-  },
-  {
-   "crypto_id": 34619,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 435,
-   "symbol": "VANA",
-   "volume_usd": 9664432.33625852
-  },
-  {
-   "crypto_id": 37562,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 436,
-   "symbol": "AIO",
-   "volume_usd": 9638967.08846564
-  },
-  {
-   "crypto_id": 32521,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 437,
-   "symbol": "NEIRO",
-   "volume_usd": 9582609.26193866
-  },
-  {
-   "crypto_id": 4172,
+   "crypto_id": 23254,
    "exchanges": 8,
    "markets": 8,
-   "rank": 438,
-   "symbol": "LUNC",
-   "volume_usd": 9529328.423829868
+   "rank": 334,
+   "symbol": "CORE",
+   "volume_usd": 13835884.14362648
+  },
+  {
+   "crypto_id": 39970,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 335,
+   "symbol": "ARX",
+   "volume_usd": 13815503.56643076
+  },
+  {
+   "crypto_id": 41912,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 336,
+   "symbol": "DGAI",
+   "volume_usd": 13800137.57011272
+  },
+  {
+   "crypto_id": 39960,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 337,
+   "symbol": "MINIMAX",
+   "volume_usd": 13774863.640612809
+  },
+  {
+   "crypto_id": 39564,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 338,
+   "symbol": "OPN",
+   "volume_usd": 13719711.22621524
+  },
+  {
+   "crypto_id": 38569,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 339,
+   "symbol": "APR",
+   "volume_usd": 13668747.853789203
+  },
+  {
+   "crypto_id": 2943,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 340,
+   "symbol": "RPL",
+   "volume_usd": 13668080.069695929
+  },
+  {
+   "crypto_id": 32966,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 341,
+   "symbol": "CATI",
+   "volume_usd": 13645062.814808
+  },
+  {
+   "crypto_id": 24647,
+   "exchanges": 22,
+   "markets": 22,
+   "rank": 342,
+   "symbol": "BERA",
+   "volume_usd": 13555039.799877157
+  },
+  {
+   "crypto_id": 7334,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 343,
+   "symbol": "CFX",
+   "volume_usd": 13554999.194038147
+  },
+  {
+   "crypto_id": 39932,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 344,
+   "symbol": "QCOM",
+   "volume_usd": 13545491.779940607
+  },
+  {
+   "crypto_id": 37534,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 345,
+   "symbol": "PLAY",
+   "volume_usd": 13449874.300068809
+  },
+  {
+   "crypto_id": 3012,
+   "exchanges": 9,
+   "markets": 9,
+   "rank": 346,
+   "symbol": "VTHO",
+   "volume_usd": 13432065.73595695
+  },
+  {
+   "crypto_id": 38908,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 347,
+   "symbol": "ALLO",
+   "volume_usd": 13419008.270000512
+  },
+  {
+   "crypto_id": 38889,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 348,
+   "symbol": "BSB",
+   "volume_usd": 13367116.219528828
+  },
+  {
+   "crypto_id": 40047,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 349,
+   "symbol": "SLX",
+   "volume_usd": 13294334.762125319
+  },
+  {
+   "crypto_id": 40116,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 350,
+   "symbol": "CRM",
+   "volume_usd": 13142220.193891572
+  },
+  {
+   "crypto_id": 39720,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 351,
+   "symbol": "EDGE",
+   "volume_usd": 13061076.399798628
+  },
+  {
+   "crypto_id": 27657,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 352,
+   "symbol": "LINEA",
+   "volume_usd": 13004172.94756125
+  },
+  {
+   "crypto_id": 1732,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 353,
+   "symbol": "NMR",
+   "volume_usd": 12889693.43933909
+  },
+  {
+   "crypto_id": 33405,
+   "exchanges": 6,
+   "markets": 6,
+   "rank": 354,
+   "symbol": "KOMA",
+   "volume_usd": 12889501.515433298
+  },
+  {
+   "crypto_id": 35697,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 355,
+   "symbol": "PI",
+   "volume_usd": 12884053.46565114
+  },
+  {
+   "crypto_id": 21846,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 356,
+   "symbol": "ID",
+   "volume_usd": 12861715.790535133
+  },
+  {
+   "crypto_id": 38175,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 357,
+   "symbol": "TAKE",
+   "volume_usd": 12823440.871979542
   },
   {
    "crypto_id": 39049,
    "exchanges": 16,
    "markets": 16,
-   "rank": 439,
+   "rank": 358,
    "symbol": "WET",
-   "volume_usd": 9517316.377195079
+   "volume_usd": 12784710.771647848
   },
   {
-   "crypto_id": 40094,
+   "crypto_id": 1966,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 359,
+   "symbol": "MANA",
+   "volume_usd": 12764412.03900338
+  },
+  {
+   "crypto_id": 41887,
    "exchanges": 17,
    "markets": 17,
-   "rank": 440,
-   "symbol": "QNTX",
-   "volume_usd": 9498697.590032201
+   "rank": 360,
+   "symbol": "MRNA",
+   "volume_usd": 12744409.57227904
   },
   {
-   "crypto_id": 40955,
+   "crypto_id": 41861,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 361,
+   "symbol": "\u725b\u6765",
+   "volume_usd": 12547199.35171113
+  },
+  {
+   "crypto_id": 14280,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 362,
+   "symbol": "EUL",
+   "volume_usd": 12430813.968472488
+  },
+  {
+   "crypto_id": 38001,
+   "exchanges": 2,
+   "markets": 2,
+   "rank": 363,
+   "symbol": "GOOGLON",
+   "volume_usd": 12372927.5526692
+  },
+  {
+   "crypto_id": 14806,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 364,
+   "symbol": "PEOPLE",
+   "volume_usd": 12343694.45022581
+  },
+  {
+   "crypto_id": 29335,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 365,
+   "symbol": "PIXEL",
+   "volume_usd": 12242906.8454018
+  },
+  {
+   "crypto_id": 4120,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 366,
+   "symbol": "PROM",
+   "volume_usd": 12229952.72732817
+  },
+  {
+   "crypto_id": 39548,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 367,
+   "symbol": "ESP",
+   "volume_usd": 12096300.56095995
+  },
+  {
+   "crypto_id": 40035,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 368,
+   "symbol": "GEV",
+   "volume_usd": 12090529.044806272
+  },
+  {
+   "crypto_id": 36713,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 369,
+   "symbol": "RESOLV",
+   "volume_usd": 12069449.59505104
+  },
+  {
+   "crypto_id": 1720,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 370,
+   "symbol": "IOTA",
+   "volume_usd": 12008902.40212258
+  },
+  {
+   "crypto_id": 36922,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 371,
+   "symbol": "H",
+   "volume_usd": 11936091.574710848
+  },
+  {
+   "crypto_id": 37571,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 372,
+   "symbol": "TOWNS",
+   "volume_usd": 11928120.280226087
+  },
+  {
+   "crypto_id": 42900,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 373,
+   "symbol": "AMDL",
+   "volume_usd": 11918675.62188701
+  },
+  {
+   "crypto_id": 13855,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 374,
+   "symbol": "ENS",
+   "volume_usd": 11782492.85949481
+  },
+  {
+   "crypto_id": 40548,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 375,
+   "symbol": "KLAC",
+   "volume_usd": 11770944.842066608
+  },
+  {
+   "crypto_id": 8425,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 376,
+   "symbol": "JASMY",
+   "volume_usd": 11709348.20688764
+  },
+  {
+   "crypto_id": 40557,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 377,
+   "symbol": "STRC",
+   "volume_usd": 11607404.940859701
+  },
+  {
+   "crypto_id": 10804,
    "exchanges": 13,
    "markets": 13,
-   "rank": 441,
-   "symbol": "GIGADEV",
-   "volume_usd": 9497150.466635149
+   "rank": 378,
+   "symbol": "FLOKI",
+   "volume_usd": 11550247.170048477
   },
   {
-   "crypto_id": 36510,
+   "crypto_id": 4269,
+   "exchanges": 2,
+   "markets": 2,
+   "rank": 379,
+   "symbol": "GT",
+   "volume_usd": 11518238.86590631
+  },
+  {
+   "crypto_id": 38178,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 380,
+   "symbol": "TRUTH",
+   "volume_usd": 11507141.624712288
+  },
+  {
+   "crypto_id": 17799,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 381,
+   "symbol": "AXL",
+   "volume_usd": 11410978.55118931
+  },
+  {
+   "crypto_id": 27565,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 382,
+   "symbol": "ARKM",
+   "volume_usd": 11309695.64053822
+  },
+  {
+   "crypto_id": 2132,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 383,
+   "symbol": "POWR",
+   "volume_usd": 11294617.653374879
+  },
+  {
+   "crypto_id": 39998,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 384,
+   "symbol": "DIS",
+   "volume_usd": 11252304.06891105
+  },
+  {
+   "crypto_id": 37414,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 385,
+   "symbol": "ESPORTS",
+   "volume_usd": 10980455.25907599
+  },
+  {
+   "crypto_id": 38117,
    "exchanges": 17,
    "markets": 17,
-   "rank": 442,
-   "symbol": "LA",
-   "volume_usd": 9447915.2724593
+   "rank": 386,
+   "symbol": "SAPIEN",
+   "volume_usd": 10915253.69393734
+  },
+  {
+   "crypto_id": 40199,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 387,
+   "symbol": "PANW",
+   "volume_usd": 10872730.473622348
+  },
+  {
+   "crypto_id": 37562,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 388,
+   "symbol": "AIO",
+   "volume_usd": 10709568.75633458
+  },
+  {
+   "crypto_id": 29555,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 389,
+   "symbol": "PORTAL",
+   "volume_usd": 10696707.183789458
+  },
+  {
+   "crypto_id": 38495,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 390,
+   "symbol": "MIRA",
+   "volume_usd": 10652746.70013138
+  },
+  {
+   "crypto_id": 23121,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 391,
+   "symbol": "BLUR",
+   "volume_usd": 10637509.94273233
+  },
+  {
+   "crypto_id": 5309,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 392,
+   "symbol": "OG",
+   "volume_usd": 10519682.28481164
+  },
+  {
+   "crypto_id": 34619,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 393,
+   "symbol": "VANA",
+   "volume_usd": 10466892.51109695
+  },
+  {
+   "crypto_id": 38554,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 394,
+   "symbol": "KGEN",
+   "volume_usd": 10461329.28948281
+  },
+  {
+   "crypto_id": 38136,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 395,
+   "symbol": "SPACE",
+   "volume_usd": 10442691.96904153
+  },
+  {
+   "crypto_id": 39467,
+   "exchanges": 9,
+   "markets": 9,
+   "rank": 396,
+   "symbol": "XCU",
+   "volume_usd": 10329482.99465383
+  },
+  {
+   "crypto_id": 40015,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 397,
+   "symbol": "WMT",
+   "volume_usd": 10253961.823328692
+  },
+  {
+   "crypto_id": 3701,
+   "exchanges": 7,
+   "markets": 7,
+   "rank": 398,
+   "symbol": "RIF",
+   "volume_usd": 10237668.599201139
+  },
+  {
+   "crypto_id": 32521,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 399,
+   "symbol": "NEIRO",
+   "volume_usd": 10135557.49959014
+  },
+  {
+   "crypto_id": 34103,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 400,
+   "symbol": "AIXBT",
+   "volume_usd": 10117345.872534081
+  },
+  {
+   "crypto_id": 1697,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 401,
+   "symbol": "BAT",
+   "volume_usd": 10113762.0974306
+  },
+  {
+   "crypto_id": 38102,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 402,
+   "symbol": "ARIA",
+   "volume_usd": 10033958.246425878
+  },
+  {
+   "crypto_id": 33824,
+   "exchanges": 20,
+   "markets": 20,
+   "rank": 403,
+   "symbol": "SYRUP",
+   "volume_usd": 10020162.9347899
+  },
+  {
+   "crypto_id": 38841,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 404,
+   "symbol": "UAI",
+   "volume_usd": 9998212.782881612
+  },
+  {
+   "crypto_id": 5999,
+   "exchanges": 1,
+   "markets": 1,
+   "rank": 405,
+   "symbol": "XT",
+   "volume_usd": 9990407.82358537
+  },
+  {
+   "crypto_id": 35053,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 406,
+   "symbol": "PIPPIN",
+   "volume_usd": 9941779.39396963
+  },
+  {
+   "crypto_id": 34118,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 407,
+   "symbol": "BANANAS31",
+   "volume_usd": 9931534.4964274
+  },
+  {
+   "crypto_id": 38864,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 408,
+   "symbol": "FOLKS",
+   "volume_usd": 9836657.74224512
+  },
+  {
+   "crypto_id": 38668,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 409,
+   "symbol": "ENSO",
+   "volume_usd": 9808525.275192408
+  },
+  {
+   "crypto_id": 11165,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 410,
+   "symbol": "ORCA",
+   "volume_usd": 9808079.04948885
+  },
+  {
+   "crypto_id": 31278,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 411,
+   "symbol": "DRIFT",
+   "volume_usd": 9788244.13287252
+  },
+  {
+   "crypto_id": 32120,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 412,
+   "symbol": "G",
+   "volume_usd": 9728786.659378488
   },
   {
    "crypto_id": 2469,
    "exchanges": 9,
    "markets": 9,
-   "rank": 443,
+   "rank": 413,
    "symbol": "ZIL",
-   "volume_usd": 9382631.276700411
+   "volume_usd": 9665708.004547022
+  },
+  {
+   "crypto_id": 36153,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 414,
+   "symbol": "FHE",
+   "volume_usd": 9640646.76519576
+  },
+  {
+   "crypto_id": 35766,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 415,
+   "symbol": "SIREN",
+   "volume_usd": 9638282.06094386
+  },
+  {
+   "crypto_id": 28933,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 416,
+   "symbol": "XAI",
+   "volume_usd": 9633919.99378098
+  },
+  {
+   "crypto_id": 29676,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 417,
+   "symbol": "AEVO",
+   "volume_usd": 9620946.473286642
+  },
+  {
+   "crypto_id": 36671,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 418,
+   "symbol": "SAHARA",
+   "volume_usd": 9602560.356832242
+  },
+  {
+   "crypto_id": 36319,
+   "exchanges": 8,
+   "markets": 8,
+   "rank": 419,
+   "symbol": "AIOT",
+   "volume_usd": 9601587.67379007
+  },
+  {
+   "crypto_id": 39671,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 420,
+   "symbol": "\u9f99\u867e",
+   "volume_usd": 9565245.99354158
+  },
+  {
+   "crypto_id": 36569,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 421,
+   "symbol": "SPK",
+   "volume_usd": 9388571.186057977
+  },
+  {
+   "crypto_id": 6719,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 422,
+   "symbol": "GRT",
+   "volume_usd": 9349438.247448351
+  },
+  {
+   "crypto_id": 39461,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 423,
+   "symbol": "INX",
+   "volume_usd": 9341579.081159512
+  },
+  {
+   "crypto_id": 10688,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 424,
+   "symbol": "YGG",
+   "volume_usd": 9325136.29902871
+  },
+  {
+   "crypto_id": 34958,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 425,
+   "symbol": "TAG",
+   "volume_usd": 9306689.920620902
+  },
+  {
+   "crypto_id": 6892,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 426,
+   "symbol": "EGLD",
+   "volume_usd": 9302503.3937918
+  },
+  {
+   "crypto_id": 21533,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 427,
+   "symbol": "LISTA",
+   "volume_usd": 9290243.75253843
+  },
+  {
+   "crypto_id": 40547,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 428,
+   "symbol": "LRCX",
+   "volume_usd": 9280270.78882366
+  },
+  {
+   "crypto_id": 39629,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 429,
+   "symbol": "APP",
+   "volume_usd": 9190295.627478281
+  },
+  {
+   "crypto_id": 34083,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 430,
+   "symbol": "ZEREBRO",
+   "volume_usd": 9165032.28167013
+  },
+  {
+   "crypto_id": 40678,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 431,
+   "symbol": "KSTR",
+   "volume_usd": 9156714.08969526
+  },
+  {
+   "crypto_id": 42697,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 432,
+   "symbol": "EWZS",
+   "volume_usd": 9127843.046078578
+  },
+  {
+   "crypto_id": 29835,
+   "exchanges": 21,
+   "markets": 21,
+   "rank": 433,
+   "symbol": "IO",
+   "volume_usd": 9050466.81182653
+  },
+  {
+   "crypto_id": 38978,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 434,
+   "symbol": "IRYS",
+   "volume_usd": 9033526.74040661
+  },
+  {
+   "crypto_id": 6841,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 435,
+   "symbol": "PHA",
+   "volume_usd": 9029965.163151221
+  },
+  {
+   "crypto_id": 40204,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 436,
+   "symbol": "AXTI",
+   "volume_usd": 9005402.269263458
+  },
+  {
+   "crypto_id": 29743,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 437,
+   "symbol": "BRETT",
+   "volume_usd": 8995512.093236852
+  },
+  {
+   "crypto_id": 39498,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 438,
+   "symbol": "SMH",
+   "volume_usd": 8993159.757329881
+  },
+  {
+   "crypto_id": 39509,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 439,
+   "symbol": "LLY",
+   "volume_usd": 8853699.771688588
+  },
+  {
+   "crypto_id": 41771,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 440,
+   "symbol": "NET",
+   "volume_usd": 8626109.492492698
+  },
+  {
+   "crypto_id": 38236,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 441,
+   "symbol": "Q",
+   "volume_usd": 8469760.43002766
+  },
+  {
+   "crypto_id": 3635,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 442,
+   "symbol": "CRO",
+   "volume_usd": 8450394.38645918
+  },
+  {
+   "crypto_id": 42324,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 443,
+   "symbol": "ANET",
+   "volume_usd": 8398257.51883301
   },
   {
    "crypto_id": 37374,
@@ -3550,1255 +3550,1255 @@
    "markets": 16,
    "rank": 444,
    "symbol": "ERA",
-   "volume_usd": 9313737.064785982
+   "volume_usd": 8393667.05312511
   },
   {
-   "crypto_id": 2300,
-   "exchanges": 8,
-   "markets": 8,
+   "crypto_id": 28884,
+   "exchanges": 1,
+   "markets": 1,
    "rank": 445,
-   "symbol": "WAXP",
-   "volume_usd": 9311607.2642712
-  },
-  {
-   "crypto_id": 8425,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 446,
-   "symbol": "JASMY",
-   "volume_usd": 9207644.76117944
-  },
-  {
-   "crypto_id": 693,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 447,
-   "symbol": "XVG",
-   "volume_usd": 9206777.05113321
-  },
-  {
-   "crypto_id": 5691,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 448,
-   "symbol": "SKL",
-   "volume_usd": 9157963.921728062
-  },
-  {
-   "crypto_id": 39720,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 449,
-   "symbol": "EDGE",
-   "volume_usd": 9133898.935900021
-  },
-  {
-   "crypto_id": 29676,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 450,
-   "symbol": "AEVO",
-   "volume_usd": 9069466.086464329
-  },
-  {
-   "crypto_id": 40828,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 451,
-   "symbol": "BNC",
-   "volume_usd": 9045793.95369921
-  },
-  {
-   "crypto_id": 2577,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 452,
-   "symbol": "RVN",
-   "volume_usd": 9043096.331929231
-  },
-  {
-   "crypto_id": 5370,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 453,
-   "symbol": "HIVE",
-   "volume_usd": 8970996.41259864
-  },
-  {
-   "crypto_id": 41861,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 454,
-   "symbol": "\u725b\u6765",
-   "volume_usd": 8931773.561635649
-  },
-  {
-   "crypto_id": 42324,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 455,
-   "symbol": "ANET",
-   "volume_usd": 8899361.283820279
-  },
-  {
-   "crypto_id": 33979,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 456,
-   "symbol": "USUAL",
-   "volume_usd": 8814609.300881319
-  },
-  {
-   "crypto_id": 3635,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 457,
-   "symbol": "CRO",
-   "volume_usd": 8809409.34675457
-  },
-  {
-   "crypto_id": 6719,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 458,
-   "symbol": "GRT",
-   "volume_usd": 8775816.550024588
-  },
-  {
-   "crypto_id": 9543,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 459,
-   "symbol": "BICO",
-   "volume_usd": 8762070.46305179
-  },
-  {
-   "crypto_id": 38864,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 460,
-   "symbol": "FOLKS",
-   "volume_usd": 8746736.621825589
-  },
-  {
-   "crypto_id": 29743,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 461,
-   "symbol": "BRETT",
-   "volume_usd": 8735340.172815299
-  },
-  {
-   "crypto_id": 35766,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 462,
-   "symbol": "SIREN",
-   "volume_usd": 8722302.931479359
-  },
-  {
-   "crypto_id": 41944,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 463,
-   "symbol": "TSLL",
-   "volume_usd": 8689833.82221649
-  },
-  {
-   "crypto_id": 7288,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 464,
-   "symbol": "XVS",
-   "volume_usd": 8683551.85017698
-  },
-  {
-   "crypto_id": 42530,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 465,
-   "symbol": "ZCSH",
-   "volume_usd": 8638756.124336919
-  },
-  {
-   "crypto_id": 38590,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 466,
-   "symbol": "\u5e01\u5b89\u4eba\u751f",
-   "volume_usd": 8585973.10727856
-  },
-  {
-   "crypto_id": 36281,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 467,
-   "symbol": "HYPER",
-   "volume_usd": 8552308.80225862
-  },
-  {
-   "crypto_id": 40224,
-   "exchanges": 18,
-   "markets": 18,
-   "rank": 468,
-   "symbol": "RE",
-   "volume_usd": 8548969.458342751
-  },
-  {
-   "crypto_id": 40942,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 469,
-   "symbol": "GS",
-   "volume_usd": 8480661.306133162
-  },
-  {
-   "crypto_id": 29835,
-   "exchanges": 21,
-   "markets": 21,
-   "rank": 470,
-   "symbol": "IO",
-   "volume_usd": 8466056.505768131
-  },
-  {
-   "crypto_id": 28298,
-   "exchanges": 8,
-   "markets": 8,
-   "rank": 471,
-   "symbol": "BEAM",
-   "volume_usd": 8448164.69606603
-  },
-  {
-   "crypto_id": 27657,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 472,
-   "symbol": "LINEA",
-   "volume_usd": 8427812.8006003
-  },
-  {
-   "crypto_id": 36153,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 473,
-   "symbol": "FHE",
-   "volume_usd": 8423928.51106454
-  },
-  {
-   "crypto_id": 40105,
-   "exchanges": 6,
-   "markets": 6,
-   "rank": 474,
-   "symbol": "BB",
-   "volume_usd": 8408043.44864071
+   "symbol": "CAPINFRA",
+   "volume_usd": 8371475.70865783
   },
   {
    "crypto_id": 35626,
    "exchanges": 15,
    "markets": 17,
-   "rank": 475,
+   "rank": 446,
    "symbol": "DATA",
-   "volume_usd": 8336723.360028661
+   "volume_usd": 8350321.3204136705
   },
   {
-   "crypto_id": 33093,
+   "crypto_id": 23335,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 447,
+   "symbol": "THE",
+   "volume_usd": 8205261.405944009
+  },
+  {
+   "crypto_id": 40911,
    "exchanges": 16,
    "markets": 16,
-   "rank": 476,
-   "symbol": "MOODENG",
-   "volume_usd": 8323259.2603288
+   "rank": 448,
+   "symbol": "TMF",
+   "volume_usd": 8202209.06274069
   },
   {
-   "crypto_id": 35114,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 477,
-   "symbol": "NAORIS",
-   "volume_usd": 8313314.26233687
-  },
-  {
-   "crypto_id": 5444,
-   "exchanges": 7,
-   "markets": 7,
-   "rank": 478,
-   "symbol": "CTSI",
-   "volume_usd": 8283341.32190132
-  },
-  {
-   "crypto_id": 38430,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 479,
-   "symbol": "AIA",
-   "volume_usd": 8260856.308484491
-  },
-  {
-   "crypto_id": 21259,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 480,
-   "symbol": "ZETA",
-   "volume_usd": 8078281.52748833
-  },
-  {
-   "crypto_id": 40113,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 481,
-   "symbol": "HIMS",
-   "volume_usd": 8067216.355143329
-  },
-  {
-   "crypto_id": 40014,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 482,
-   "symbol": "V",
-   "volume_usd": 7942807.724793989
-  },
-  {
-   "crypto_id": 7326,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 483,
-   "symbol": "DEXE",
-   "volume_usd": 7886567.157155749
-  },
-  {
-   "crypto_id": 39521,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 484,
-   "symbol": "AZTEC",
-   "volume_usd": 7873982.16544469
+   "crypto_id": 41949,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 449,
+   "symbol": "IONQ",
+   "volume_usd": 8198603.886501991
   },
   {
    "crypto_id": 38515,
    "exchanges": 18,
    "markets": 18,
-   "rank": 485,
+   "rank": 450,
    "symbol": "2Z",
-   "volume_usd": 7852620.12072523
+   "volume_usd": 7976059.615252831
   },
   {
-   "crypto_id": 8119,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 486,
-   "symbol": "SFP",
-   "volume_usd": 7822556.44195102
+   "crypto_id": 2011,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 451,
+   "symbol": "XTZ",
+   "volume_usd": 7972664.65820737
   },
   {
-   "crypto_id": 1896,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 487,
-   "symbol": "ZRX",
-   "volume_usd": 7814318.742599932
-  },
-  {
-   "crypto_id": 11156,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 488,
-   "symbol": "ETHDYDX",
-   "volume_usd": 7656668.14842463
-  },
-  {
-   "crypto_id": 5229,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 489,
-   "symbol": "ASR",
-   "volume_usd": 7653498.97859969
-  },
-  {
-   "crypto_id": 42378,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 490,
-   "symbol": "BWET",
-   "volume_usd": 7642343.996059401
-  },
-  {
-   "crypto_id": 27872,
+   "crypto_id": 37004,
    "exchanges": 1,
-   "markets": 1,
-   "rank": 491,
-   "symbol": "TRUMP",
-   "volume_usd": 7622678.22065618
+   "markets": 2,
+   "rank": 452,
+   "symbol": "TSLAX",
+   "volume_usd": 7846280.08770218
   },
   {
-   "crypto_id": 39461,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 492,
-   "symbol": "INX",
-   "volume_usd": 7614420.4751161905
-  },
-  {
-   "crypto_id": 38309,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 493,
-   "symbol": "HOLO",
-   "volume_usd": 7593586.607570219
-  },
-  {
-   "crypto_id": 41918,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 494,
-   "symbol": "DJT",
-   "volume_usd": 7577294.781385391
-  },
-  {
-   "crypto_id": 6958,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 495,
-   "symbol": "ACH",
-   "volume_usd": 7499736.28202817
-  },
-  {
-   "crypto_id": 39997,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 496,
-   "symbol": "UBER",
-   "volume_usd": 7480070.25808128
-  },
-  {
-   "crypto_id": 35214,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 497,
-   "symbol": "BMT",
-   "volume_usd": 7433175.005756369
+   "crypto_id": 42766,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 453,
+   "symbol": "SOXX",
+   "volume_usd": 7837675.66820189
   },
   {
    "crypto_id": 38481,
    "exchanges": 14,
    "markets": 14,
-   "rank": 498,
+   "rank": 454,
    "symbol": "XAN",
-   "volume_usd": 7423310.68608521
+   "volume_usd": 7774560.08222657
   },
   {
-   "crypto_id": 39493,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 499,
-   "symbol": "IWM",
-   "volume_usd": 7419709.871372639
-  },
-  {
-   "crypto_id": 40802,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 500,
-   "symbol": "APLD",
-   "volume_usd": 7373073.025572389
-  },
-  {
-   "crypto_id": 42370,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 501,
-   "symbol": "OKLO",
-   "volume_usd": 7370801.641211751
-  },
-  {
-   "crypto_id": 36119,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 502,
-   "symbol": "WAL",
-   "volume_usd": 7363501.73259206
-  },
-  {
-   "crypto_id": 38841,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 503,
-   "symbol": "UAI",
-   "volume_usd": 7322974.126217349
-  },
-  {
-   "crypto_id": 35268,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 504,
-   "symbol": "GPS",
-   "volume_usd": 7300045.012212779
-  },
-  {
-   "crypto_id": 36238,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 505,
-   "symbol": "XPIN",
-   "volume_usd": 7294091.55313461
-  },
-  {
-   "crypto_id": 12147,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 506,
-   "symbol": "SYN",
-   "volume_usd": 7283177.32716738
-  },
-  {
-   "crypto_id": 40517,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 507,
-   "symbol": "ALAB",
-   "volume_usd": 7270799.791563921
-  },
-  {
-   "crypto_id": 40203,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 508,
-   "symbol": "CRDO",
-   "volume_usd": 7201064.0752501795
-  },
-  {
-   "crypto_id": 42525,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 509,
-   "symbol": "AXIS",
-   "volume_usd": 7122209.779364161
-  },
-  {
-   "crypto_id": 9903,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 510,
-   "symbol": "CVX",
-   "volume_usd": 7120481.18032896
-  },
-  {
-   "crypto_id": 38359,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 511,
-   "symbol": "STBL",
-   "volume_usd": 7002978.66482777
-  },
-  {
-   "crypto_id": 1214,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 512,
-   "symbol": "LSK",
-   "volume_usd": 6985643.18245485
-  },
-  {
-   "crypto_id": 40843,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 513,
-   "symbol": "SNOW",
-   "volume_usd": 6963005.30344027
-  },
-  {
-   "crypto_id": 39685,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 514,
-   "symbol": "EWJ",
-   "volume_usd": 6908702.260077501
-  },
-  {
-   "crypto_id": 39996,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 515,
-   "symbol": "HD",
-   "volume_usd": 6897734.1785238115
-  },
-  {
-   "crypto_id": 38136,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 516,
-   "symbol": "SPACE",
-   "volume_usd": 6885568.54035779
-  },
-  {
-   "crypto_id": 3814,
-   "exchanges": 6,
-   "markets": 6,
-   "rank": 517,
-   "symbol": "CELR",
-   "volume_usd": 6881392.02341084
-  },
-  {
-   "crypto_id": 35697,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 518,
-   "symbol": "PI",
-   "volume_usd": 6876356.730218201
-  },
-  {
-   "crypto_id": 12999,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 519,
-   "symbol": "SSV",
-   "volume_usd": 6852148.10280522
-  },
-  {
-   "crypto_id": 41973,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 520,
-   "symbol": "ZS",
-   "volume_usd": 6799403.562116721
-  },
-  {
-   "crypto_id": 3217,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 521,
-   "symbol": "ONG",
-   "volume_usd": 6715471.143106961
-  },
-  {
-   "crypto_id": 40679,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 522,
-   "symbol": "TTWO",
-   "volume_usd": 6713277.186106499
-  },
-  {
-   "crypto_id": 37166,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 523,
-   "symbol": "ONE",
-   "volume_usd": 6698289.442906589
-  },
-  {
-   "crypto_id": 2405,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 524,
-   "symbol": "IOST",
-   "volume_usd": 6683650.141971669
-  },
-  {
-   "crypto_id": 35051,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 525,
-   "symbol": "SONIC",
-   "volume_usd": 6674598.9590589
-  },
-  {
-   "crypto_id": 42371,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 526,
-   "symbol": "TWST",
-   "volume_usd": 6613197.90384954
-  },
-  {
-   "crypto_id": 38892,
-   "exchanges": 19,
-   "markets": 19,
-   "rank": 527,
-   "symbol": "STABLE",
-   "volume_usd": 6566368.849420459
-  },
-  {
-   "crypto_id": 36569,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 528,
-   "symbol": "SPK",
-   "volume_usd": 6540469.233272579
-  },
-  {
-   "crypto_id": 38427,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 529,
-   "symbol": "ZBT",
-   "volume_usd": 6512971.489378711
-  },
-  {
-   "crypto_id": 30746,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 530,
-   "symbol": "BB",
-   "volume_usd": 6502213.237092511
-  },
-  {
-   "crypto_id": 40013,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 531,
-   "symbol": "JPM",
-   "volume_usd": 6491422.63996232
-  },
-  {
-   "crypto_id": 40575,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 532,
-   "symbol": "WEN",
-   "volume_usd": 6430036.651487361
-  },
-  {
-   "crypto_id": 3012,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 533,
-   "symbol": "VTHO",
-   "volume_usd": 6416419.614170451
-  },
-  {
-   "crypto_id": 1684,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 534,
-   "symbol": "QTUM",
-   "volume_usd": 6415378.723779101
-  },
-  {
-   "crypto_id": 35319,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 535,
-   "symbol": "ANIME",
-   "volume_usd": 6410751.88456795
-  },
-  {
-   "crypto_id": 39725,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 536,
-   "symbol": "PAYP",
-   "volume_usd": 6407793.505274461
-  },
-  {
-   "crypto_id": 34987,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 537,
-   "symbol": "FLOCK",
-   "volume_usd": 6375614.414929241
-  },
-  {
-   "crypto_id": 5034,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 538,
-   "symbol": "KSM",
-   "volume_usd": 6359356.30296717
-  },
-  {
-   "crypto_id": 38468,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 539,
-   "symbol": "HANA",
-   "volume_usd": 6339206.175520099
-  },
-  {
-   "crypto_id": 33372,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 540,
-   "symbol": "CARV",
-   "volume_usd": 6314325.005720849
-  },
-  {
-   "crypto_id": 40833,
+   "crypto_id": 40694,
    "exchanges": 1,
    "markets": 1,
-   "rank": 541,
-   "symbol": "SKHY",
-   "volume_usd": 6311479.17236415
+   "rank": 455,
+   "symbol": "SPY",
+   "volume_usd": 7749624.8071688
   },
   {
-   "crypto_id": 40913,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 542,
-   "symbol": "BITO",
-   "volume_usd": 6301952.33871824
+   "crypto_id": 31525,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 456,
+   "symbol": "TAIKO",
+   "volume_usd": 7741526.71076941
   },
   {
-   "crypto_id": 36462,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 543,
-   "symbol": "A",
-   "volume_usd": 6277012.14942897
-  },
-  {
-   "crypto_id": 38869,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 544,
-   "symbol": "US",
-   "volume_usd": 6260560.489323921
-  },
-  {
-   "crypto_id": 36933,
+   "crypto_id": 11156,
    "exchanges": 10,
    "markets": 10,
-   "rank": 545,
-   "symbol": "XNY",
-   "volume_usd": 6254856.688096
-  },
-  {
-   "crypto_id": 29073,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 546,
-   "symbol": "ALT",
-   "volume_usd": 6165401.32759173
-  },
-  {
-   "crypto_id": 39671,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 547,
-   "symbol": "\u9f99\u867e",
-   "volume_usd": 6164895.633834991
-  },
-  {
-   "crypto_id": 36063,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 548,
-   "symbol": "BR",
-   "volume_usd": 6135112.274094889
-  },
-  {
-   "crypto_id": 35931,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 549,
-   "symbol": "ZORA",
-   "volume_usd": 6085593.765122211
-  },
-  {
-   "crypto_id": 36156,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 550,
-   "symbol": "GUN",
-   "volume_usd": 6084028.232029619
-  },
-  {
-   "crypto_id": 41970,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 551,
-   "symbol": "DDOG",
-   "volume_usd": 6049923.558909399
-  },
-  {
-   "crypto_id": 37298,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 552,
-   "symbol": "VELVET",
-   "volume_usd": 6039548.55320575
-  },
-  {
-   "crypto_id": 39499,
-   "exchanges": 17,
-   "markets": 17,
-   "rank": 553,
-   "symbol": "RIVN",
-   "volume_usd": 6033190.276079129
-  },
-  {
-   "crypto_id": 7431,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 554,
-   "symbol": "AKT",
-   "volume_usd": 6030873.44494606
-  },
-  {
-   "crypto_id": 7501,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 555,
-   "symbol": "WOO",
-   "volume_usd": 6009957.81854558
-  },
-  {
-   "crypto_id": 32194,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 556,
-   "symbol": "STO",
-   "volume_usd": 6008033.53246731
-  },
-  {
-   "crypto_id": 3637,
-   "exchanges": 1,
-   "markets": 1,
-   "rank": 557,
-   "symbol": "AERGO",
-   "volume_usd": 5990542.13595552
-  },
-  {
-   "crypto_id": 42696,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 558,
-   "symbol": "OXY",
-   "volume_usd": 5972765.774437
-  },
-  {
-   "crypto_id": 38557,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 559,
-   "symbol": "4",
-   "volume_usd": 5948294.07730123
-  },
-  {
-   "crypto_id": 34926,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 560,
-   "symbol": "ARC",
-   "volume_usd": 5947756.353459359
-  },
-  {
-   "crypto_id": 37571,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 561,
-   "symbol": "TOWNS",
-   "volume_usd": 5906091.93112121
-  },
-  {
-   "crypto_id": 23756,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 562,
-   "symbol": "CGPT",
-   "volume_usd": 5886256.711983109
-  },
-  {
-   "crypto_id": 42406,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 563,
-   "symbol": "MCD",
-   "volume_usd": 5830980.63414596
-  },
-  {
-   "crypto_id": 38037,
-   "exchanges": 2,
-   "markets": 2,
-   "rank": 564,
-   "symbol": "AAPLON",
-   "volume_usd": 5830560.67866338
-  },
-  {
-   "crypto_id": 24613,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 565,
-   "symbol": "EDU",
-   "volume_usd": 5789724.512499189
-  },
-  {
-   "crypto_id": 40007,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 566,
-   "symbol": "FLNC",
-   "volume_usd": 5778982.426740479
-  },
-  {
-   "crypto_id": 7978,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 567,
-   "symbol": "FIDA",
-   "volume_usd": 5778971.84600031
-  },
-  {
-   "crypto_id": 28932,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 568,
-   "symbol": "DYM",
-   "volume_usd": 5756998.589913769
-  },
-  {
-   "crypto_id": 35710,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 569,
-   "symbol": "SHELL",
-   "volume_usd": 5733308.90313904
-  },
-  {
-   "crypto_id": 30083,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 570,
-   "symbol": "ATH",
-   "volume_usd": 5700006.8128622
-  },
-  {
-   "crypto_id": 36713,
-   "exchanges": 14,
-   "markets": 14,
-   "rank": 571,
-   "symbol": "RESOLV",
-   "volume_usd": 5660453.295424319
-  },
-  {
-   "crypto_id": 32120,
-   "exchanges": 12,
-   "markets": 12,
-   "rank": 572,
-   "symbol": "G",
-   "volume_usd": 5643941.18479327
-  },
-  {
-   "crypto_id": 39071,
-   "exchanges": 16,
-   "markets": 16,
-   "rank": 573,
-   "symbol": "CYS",
-   "volume_usd": 5638051.584899481
-  },
-  {
-   "crypto_id": 35929,
-   "exchanges": 11,
-   "markets": 11,
-   "rank": 574,
-   "symbol": "DOLO",
-   "volume_usd": 5617336.229974901
-  },
-  {
-   "crypto_id": 36770,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 575,
-   "symbol": "AIN",
-   "volume_usd": 5591156.534255931
-  },
-  {
-   "crypto_id": 35747,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 576,
-   "symbol": "DOOD",
-   "volume_usd": 5585168.699083719
-  },
-  {
-   "crypto_id": 42676,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 577,
-   "symbol": "EIDO",
-   "volume_usd": 5568922.33618211
+   "rank": 457,
+   "symbol": "ETHDYDX",
+   "volume_usd": 7727780.166532409
   },
   {
    "crypto_id": 32198,
    "exchanges": 13,
    "markets": 13,
-   "rank": 578,
+   "rank": 458,
    "symbol": "BABY",
-   "volume_usd": 5558578.5230537895
+   "volume_usd": 7686568.077857701
   },
   {
-   "crypto_id": 37495,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 579,
-   "symbol": "TREE",
-   "volume_usd": 5478620.48458509
-  },
-  {
-   "crypto_id": 1727,
-   "exchanges": 10,
-   "markets": 10,
-   "rank": 580,
-   "symbol": "BNT",
-   "volume_usd": 5461646.738276689
-  },
-  {
-   "crypto_id": 34880,
+   "crypto_id": 38430,
    "exchanges": 11,
    "markets": 11,
-   "rank": 581,
-   "symbol": "ALCH",
-   "volume_usd": 5429836.61113468
+   "rank": 459,
+   "symbol": "AIA",
+   "volume_usd": 7614003.533485649
   },
   {
-   "crypto_id": 40008,
+   "crypto_id": 36281,
    "exchanges": 16,
    "markets": 16,
-   "rank": 582,
-   "symbol": "ZEST",
-   "volume_usd": 5426803.09485851
+   "rank": 460,
+   "symbol": "HYPER",
+   "volume_usd": 7602654.069700461
   },
   {
-   "crypto_id": 39633,
+   "crypto_id": 11294,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 461,
+   "symbol": "RARE",
+   "volume_usd": 7591054.529760551
+  },
+  {
+   "crypto_id": 40857,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 462,
+   "symbol": "CXMT",
+   "volume_usd": 7586743.43208417
+  },
+  {
+   "crypto_id": 7326,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 463,
+   "symbol": "DEXE",
+   "volume_usd": 7514438.12969354
+  },
+  {
+   "crypto_id": 35114,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 464,
+   "symbol": "NAORIS",
+   "volume_usd": 7434667.989933689
+  },
+  {
+   "crypto_id": 32880,
    "exchanges": 15,
    "markets": 15,
-   "rank": 583,
-   "symbol": "RDDT",
-   "volume_usd": 5416592.0757863615
-  },
-  {
-   "crypto_id": 36737,
-   "exchanges": 13,
-   "markets": 13,
-   "rank": 584,
-   "symbol": "TRADOOR",
-   "volume_usd": 5402566.982630419
-  },
-  {
-   "crypto_id": 7653,
-   "exchanges": 9,
-   "markets": 9,
-   "rank": 585,
-   "symbol": "ROSE",
-   "volume_usd": 5337679.617854001
+   "rank": 465,
+   "symbol": "KAIA",
+   "volume_usd": 7353481.631659009
   },
   {
    "crypto_id": 2586,
    "exchanges": 16,
    "markets": 16,
-   "rank": 586,
+   "rank": 466,
    "symbol": "SNX",
-   "volume_usd": 5302926.05684435
+   "volume_usd": 7323949.0409350805
   },
   {
-   "crypto_id": 4006,
+   "crypto_id": 28298,
+   "exchanges": 8,
+   "markets": 8,
+   "rank": 467,
+   "symbol": "BEAM",
+   "volume_usd": 7267076.784954069
+  },
+  {
+   "crypto_id": 35214,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 468,
+   "symbol": "BMT",
+   "volume_usd": 7235485.52145665
+  },
+  {
+   "crypto_id": 40008,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 469,
+   "symbol": "ZEST",
+   "volume_usd": 7178141.8709350685
+  },
+  {
+   "crypto_id": 38359,
    "exchanges": 13,
    "markets": 13,
-   "rank": 587,
-   "symbol": "AWE",
-   "volume_usd": 5270270.459019081
+   "rank": 470,
+   "symbol": "STBL",
+   "volume_usd": 7167529.96115587
   },
   {
-   "crypto_id": 27750,
+   "crypto_id": 36119,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 471,
+   "symbol": "WAL",
+   "volume_usd": 7141378.125935989
+  },
+  {
+   "crypto_id": 35600,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 472,
+   "symbol": "SIGN",
+   "volume_usd": 7118209.368713069
+  },
+  {
+   "crypto_id": 38371,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 473,
+   "symbol": "ZKC",
+   "volume_usd": 7090272.937401341
+  },
+  {
+   "crypto_id": 36510,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 474,
+   "symbol": "LA",
+   "volume_usd": 7076606.41383745
+  },
+  {
+   "crypto_id": 33979,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 475,
+   "symbol": "USUAL",
+   "volume_usd": 7065513.61988156
+  },
+  {
+   "crypto_id": 33440,
    "exchanges": 12,
    "markets": 12,
-   "rank": 588,
-   "symbol": "TOSHI",
-   "volume_usd": 5261949.64213487
+   "rank": 476,
+   "symbol": "GOAT",
+   "volume_usd": 6970842.0656366395
   },
   {
-   "crypto_id": 40912,
+   "crypto_id": 40942,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 477,
+   "symbol": "GS",
+   "volume_usd": 6958848.92845365
+  },
+  {
+   "crypto_id": 40224,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 478,
+   "symbol": "RE",
+   "volume_usd": 6923698.308049948
+  },
+  {
+   "crypto_id": 21259,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 479,
+   "symbol": "ZETA",
+   "volume_usd": 6909903.174502608
+  },
+  {
+   "crypto_id": 40802,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 480,
+   "symbol": "APLD",
+   "volume_usd": 6903662.929455239
+  },
+  {
+   "crypto_id": 40913,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 481,
+   "symbol": "BITO",
+   "volume_usd": 6897477.539107979
+  },
+  {
+   "crypto_id": 28452,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 482,
+   "symbol": "RATS",
+   "volume_usd": 6867004.5330418395
+  },
+  {
+   "crypto_id": 38309,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 483,
+   "symbol": "HOLO",
+   "volume_usd": 6823534.460454119
+  },
+  {
+   "crypto_id": 35268,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 484,
+   "symbol": "GPS",
+   "volume_usd": 6816265.991924771
+  },
+  {
+   "crypto_id": 28932,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 485,
+   "symbol": "DYM",
+   "volume_usd": 6772635.12309585
+  },
+  {
+   "crypto_id": 41944,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 486,
+   "symbol": "TSLL",
+   "volume_usd": 6743781.73461918
+  },
+  {
+   "crypto_id": 36769,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 487,
+   "symbol": "BULLA",
+   "volume_usd": 6680173.736698601
+  },
+  {
+   "crypto_id": 1896,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 488,
+   "symbol": "ZRX",
+   "volume_usd": 6663157.428725159
+  },
+  {
+   "crypto_id": 39634,
+   "exchanges": 18,
+   "markets": 18,
+   "rank": 489,
+   "symbol": "IBM",
+   "volume_usd": 6616884.875152519
+  },
+  {
+   "crypto_id": 12999,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 490,
+   "symbol": "SSV",
+   "volume_usd": 6563195.72802817
+  },
+  {
+   "crypto_id": 38427,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 491,
+   "symbol": "ZBT",
+   "volume_usd": 6560201.438845821
+  },
+  {
+   "crypto_id": 40014,
    "exchanges": 14,
    "markets": 14,
-   "rank": 589,
-   "symbol": "TBT",
-   "volume_usd": 5251702.66923535
+   "rank": 492,
+   "symbol": "V",
+   "volume_usd": 6528495.47182116
   },
   {
-   "crypto_id": 7737,
+   "crypto_id": 35931,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 493,
+   "symbol": "ZORA",
+   "volume_usd": 6488571.08297883
+  },
+  {
+   "crypto_id": 2405,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 494,
+   "symbol": "IOST",
+   "volume_usd": 6460845.74423579
+  },
+  {
+   "crypto_id": 36410,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 495,
+   "symbol": "MYX",
+   "volume_usd": 6449769.481408029
+  },
+  {
+   "crypto_id": 39387,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 496,
+   "symbol": "ELSA",
+   "volume_usd": 6414221.811631661
+  },
+  {
+   "crypto_id": 40951,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 497,
+   "symbol": "AGPU",
+   "volume_usd": 6387274.76329453
+  },
+  {
+   "crypto_id": 33152,
    "exchanges": 14,
    "markets": 14,
-   "rank": 590,
-   "symbol": "API3",
-   "volume_usd": 5192077.2659884
+   "rank": 498,
+   "symbol": "WCT",
+   "volume_usd": 6382509.810519051
   },
   {
-   "crypto_id": 3701,
-   "exchanges": 7,
-   "markets": 7,
-   "rank": 591,
-   "symbol": "RIF",
-   "volume_usd": 5180845.26998679
+   "crypto_id": 5665,
+   "exchanges": 3,
+   "markets": 3,
+   "rank": 499,
+   "symbol": "HNT",
+   "volume_usd": 6366821.90933473
   },
   {
-   "crypto_id": 39961,
+   "crypto_id": 23756,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 500,
+   "symbol": "CGPT",
+   "volume_usd": 6343629.470393529
+  },
+  {
+   "crypto_id": 32087,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 501,
+   "symbol": "SOPH",
+   "volume_usd": 6332201.664619751
+  },
+  {
+   "crypto_id": 39685,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 502,
+   "symbol": "EWJ",
+   "volume_usd": 6324693.925160708
+  },
+  {
+   "crypto_id": 27872,
+   "exchanges": 1,
+   "markets": 1,
+   "rank": 503,
+   "symbol": "TRUMP",
+   "volume_usd": 6321110.42396466
+  },
+  {
+   "crypto_id": 1214,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 504,
+   "symbol": "LSK",
+   "volume_usd": 6257437.712046221
+  },
+  {
+   "crypto_id": 34926,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 505,
+   "symbol": "ARC",
+   "volume_usd": 6246130.73618016
+  },
+  {
+   "crypto_id": 38468,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 506,
+   "symbol": "HANA",
+   "volume_usd": 6244233.39255292
+  },
+  {
+   "crypto_id": 32724,
+   "exchanges": 6,
+   "markets": 6,
+   "rank": 507,
+   "symbol": "CAT",
+   "volume_usd": 6215614.15787824
+  },
+  {
+   "crypto_id": 7431,
    "exchanges": 14,
    "markets": 14,
-   "rank": 592,
-   "symbol": "TENCENT",
-   "volume_usd": 5179700.213333109
+   "rank": 508,
+   "symbol": "AKT",
+   "volume_usd": 6209737.24821161
+  },
+  {
+   "crypto_id": 39521,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 509,
+   "symbol": "AZTEC",
+   "volume_usd": 6198706.93986577
+  },
+  {
+   "crypto_id": 39071,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 510,
+   "symbol": "CYS",
+   "volume_usd": 6187977.3783734795
+  },
+  {
+   "crypto_id": 35647,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 511,
+   "symbol": "TST",
+   "volume_usd": 6179672.66080404
+  },
+  {
+   "crypto_id": 37298,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 512,
+   "symbol": "VELVET",
+   "volume_usd": 6160315.009825439
+  },
+  {
+   "crypto_id": 3217,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 513,
+   "symbol": "ONG",
+   "volume_usd": 6155288.599917261
+  },
+  {
+   "crypto_id": 42378,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 514,
+   "symbol": "BWET",
+   "volume_usd": 6127207.991556031
+  },
+  {
+   "crypto_id": 38464,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 515,
+   "symbol": "NOM",
+   "volume_usd": 6071592.202766409
+  },
+  {
+   "crypto_id": 36352,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 516,
+   "symbol": "B2",
+   "volume_usd": 6012152.087348491
+  },
+  {
+   "crypto_id": 3637,
+   "exchanges": 1,
+   "markets": 1,
+   "rank": 517,
+   "symbol": "AERGO",
+   "volume_usd": 5991379.69059094
+  },
+  {
+   "crypto_id": 5617,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 518,
+   "symbol": "UMA",
+   "volume_usd": 5982946.80828362
+  },
+  {
+   "crypto_id": 18069,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 519,
+   "symbol": "GMT",
+   "volume_usd": 5911598.3146935515
+  },
+  {
+   "crypto_id": 36102,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 520,
+   "symbol": "PARTI",
+   "volume_usd": 5911096.15049834
+  },
+  {
+   "crypto_id": 2566,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 521,
+   "symbol": "ONT",
+   "volume_usd": 5902361.33338752
+  },
+  {
+   "crypto_id": 4172,
+   "exchanges": 8,
+   "markets": 8,
+   "rank": 522,
+   "symbol": "LUNC",
+   "volume_usd": 5868653.93249781
+  },
+  {
+   "crypto_id": 3814,
+   "exchanges": 6,
+   "markets": 6,
+   "rank": 523,
+   "symbol": "CELR",
+   "volume_usd": 5868293.9856761
+  },
+  {
+   "crypto_id": 40013,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 524,
+   "symbol": "JPM",
+   "volume_usd": 5809047.7762109
+  },
+  {
+   "crypto_id": 7501,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 525,
+   "symbol": "WOO",
+   "volume_usd": 5788223.58348479
+  },
+  {
+   "crypto_id": 36462,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 526,
+   "symbol": "A",
+   "volume_usd": 5774790.6265707705
+  },
+  {
+   "crypto_id": 32194,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 527,
+   "symbol": "STO",
+   "volume_usd": 5755466.69222487
+  },
+  {
+   "crypto_id": 35710,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 528,
+   "symbol": "SHELL",
+   "volume_usd": 5627285.703704829
+  },
+  {
+   "crypto_id": 40843,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 529,
+   "symbol": "SNOW",
+   "volume_usd": 5623494.074049321
+  },
+  {
+   "crypto_id": 41950,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 530,
+   "symbol": "TEM",
+   "volume_usd": 5620176.373364221
   },
   {
    "crypto_id": 31838,
    "exchanges": 13,
    "markets": 13,
-   "rank": 593,
+   "rank": 531,
    "symbol": "COOKIE",
-   "volume_usd": 5156666.86404968
+   "volume_usd": 5610977.452806312
   },
   {
-   "crypto_id": 39953,
+   "crypto_id": 40010,
    "exchanges": 16,
    "markets": 16,
-   "rank": 594,
-   "symbol": "EBAY",
-   "volume_usd": 5151343.325465909
+   "rank": 532,
+   "symbol": "GLW",
+   "volume_usd": 5568623.33952794
   },
   {
-   "crypto_id": 15248,
-   "exchanges": 6,
-   "markets": 6,
-   "rank": 595,
-   "symbol": "SANTOS",
-   "volume_usd": 5131702.23869048
-  },
-  {
-   "crypto_id": 40980,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 596,
-   "symbol": "DOS",
-   "volume_usd": 5126964.7772711
-  },
-  {
-   "crypto_id": 41972,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 597,
-   "symbol": "MDB",
-   "volume_usd": 5113406.767904931
-  },
-  {
-   "crypto_id": 3964,
-   "exchanges": 15,
-   "markets": 15,
-   "rank": 598,
-   "symbol": "RSR",
-   "volume_usd": 5076157.59599022
-  },
-  {
-   "crypto_id": 40118,
+   "crypto_id": 40679,
    "exchanges": 16,
    "markets": 16,
-   "rank": 599,
-   "symbol": "ONDS",
-   "volume_usd": 5072248.365437931
+   "rank": 533,
+   "symbol": "TTWO",
+   "volume_usd": 5567604.116151442
+  },
+  {
+   "crypto_id": 9903,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 534,
+   "symbol": "CVX",
+   "volume_usd": 5548208.17193354
+  },
+  {
+   "crypto_id": 41783,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 535,
+   "symbol": "KODEX200",
+   "volume_usd": 5522191.0407214705
+  },
+  {
+   "crypto_id": 40065,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 536,
+   "symbol": "CRWD",
+   "volume_usd": 5447334.08733075
+  },
+  {
+   "crypto_id": 41982,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 537,
+   "symbol": "GPRO",
+   "volume_usd": 5415282.842142571
+  },
+  {
+   "crypto_id": 38489,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 538,
+   "symbol": "COAI",
+   "volume_usd": 5410505.50059607
+  },
+  {
+   "crypto_id": 40003,
+   "exchanges": 9,
+   "markets": 9,
+   "rank": 539,
+   "symbol": "PURR",
+   "volume_usd": 5375875.579701881
+  },
+  {
+   "crypto_id": 1684,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 540,
+   "symbol": "QTUM",
+   "volume_usd": 5270683.66177078
+  },
+  {
+   "crypto_id": 8536,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 541,
+   "symbol": "MASK",
+   "volume_usd": 5270550.008769809
+  },
+  {
+   "crypto_id": 41973,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 542,
+   "symbol": "ZS",
+   "volume_usd": 5264490.68531615
+  },
+  {
+   "crypto_id": 5864,
+   "exchanges": 9,
+   "markets": 9,
+   "rank": 543,
+   "symbol": "YFI",
+   "volume_usd": 5247891.03367869
   },
   {
    "crypto_id": 38506,
    "exchanges": 11,
    "markets": 11,
-   "rank": 600,
+   "rank": 544,
    "symbol": "LIGHT",
-   "volume_usd": 5070287.42389919
+   "volume_usd": 5236872.34441982
+  },
+  {
+   "crypto_id": 39996,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 545,
+   "symbol": "HD",
+   "volume_usd": 5231063.28417853
+  },
+  {
+   "crypto_id": 39725,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 546,
+   "symbol": "PAYP",
+   "volume_usd": 5197014.09372998
+  },
+  {
+   "crypto_id": 39997,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 547,
+   "symbol": "UBER",
+   "volume_usd": 5188704.457385839
+  },
+  {
+   "crypto_id": 40912,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 548,
+   "symbol": "TBT",
+   "volume_usd": 5162858.63216864
+  },
+  {
+   "crypto_id": 40575,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 549,
+   "symbol": "WEN",
+   "volume_usd": 5161975.459179941
+  },
+  {
+   "crypto_id": 35747,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 550,
+   "symbol": "DOOD",
+   "volume_usd": 5151491.1636549
+  },
+  {
+   "crypto_id": 3964,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 551,
+   "symbol": "RSR",
+   "volume_usd": 5144120.88153164
+  },
+  {
+   "crypto_id": 4846,
+   "exchanges": 7,
+   "markets": 7,
+   "rank": 552,
+   "symbol": "KAVA",
+   "volume_usd": 5137577.325293001
+  },
+  {
+   "crypto_id": 12894,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 553,
+   "symbol": "SQD",
+   "volume_usd": 5131620.17058607
+  },
+  {
+   "crypto_id": 42406,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 554,
+   "symbol": "MCD",
+   "volume_usd": 5058962.1072292095
+  },
+  {
+   "crypto_id": 34987,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 555,
+   "symbol": "FLOCK",
+   "volume_usd": 5057395.055950881
+  },
+  {
+   "crypto_id": 37340,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 556,
+   "symbol": "C",
+   "volume_usd": 5046664.34267421
+  },
+  {
+   "crypto_id": 37495,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 557,
+   "symbol": "TREE",
+   "volume_usd": 5039965.739664969
+  },
+  {
+   "crypto_id": 24613,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 558,
+   "symbol": "EDU",
+   "volume_usd": 5023032.25393966
+  },
+  {
+   "crypto_id": 2777,
+   "exchanges": 10,
+   "markets": 10,
+   "rank": 559,
+   "symbol": "IOTX",
+   "volume_usd": 5012287.11318364
+  },
+  {
+   "crypto_id": 34285,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 560,
+   "symbol": "CLANKER",
+   "volume_usd": 4998872.326240199
+  },
+  {
+   "crypto_id": 21585,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 561,
+   "symbol": "SAFE",
+   "volume_usd": 4995537.627950751
+  },
+  {
+   "crypto_id": 5370,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 562,
+   "symbol": "HIVE",
+   "volume_usd": 4995129.300628171
+  },
+  {
+   "crypto_id": 8719,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 563,
+   "symbol": "ILV",
+   "volume_usd": 4988964.05145154
+  },
+  {
+   "crypto_id": 40552,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 564,
+   "symbol": "SONY",
+   "volume_usd": 4987437.78575653
+  },
+  {
+   "crypto_id": 11568,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 565,
+   "symbol": "AGLD",
+   "volume_usd": 4980978.98744579
+  },
+  {
+   "crypto_id": 42618,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 566,
+   "symbol": "CEG",
+   "volume_usd": 4948470.19052669
+  },
+  {
+   "crypto_id": 6958,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 567,
+   "symbol": "ACH",
+   "volume_usd": 4946796.541225921
+  },
+  {
+   "crypto_id": 37166,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 568,
+   "symbol": "ONE",
+   "volume_usd": 4884333.523881921
+  },
+  {
+   "crypto_id": 3992,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 569,
+   "symbol": "COTI",
+   "volume_usd": 4876067.031988921
+  },
+  {
+   "crypto_id": 38892,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 570,
+   "symbol": "STABLE",
+   "volume_usd": 4875152.78793212
+  },
+  {
+   "crypto_id": 41972,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 571,
+   "symbol": "MDB",
+   "volume_usd": 4865150.6120338105
+  },
+  {
+   "crypto_id": 36156,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 572,
+   "symbol": "GUN",
+   "volume_usd": 4850999.33422659
+  },
+  {
+   "crypto_id": 38669,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 573,
+   "symbol": "RECALL",
+   "volume_usd": 4840940.885018331
+  },
+  {
+   "crypto_id": 11857,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 574,
+   "symbol": "GMX",
+   "volume_usd": 4832231.95721555
+  },
+  {
+   "crypto_id": 36369,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 575,
+   "symbol": "HAEDAL",
+   "volume_usd": 4804406.972041021
+  },
+  {
+   "crypto_id": 42530,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 576,
+   "symbol": "ZCSH",
+   "volume_usd": 4799504.68783506
+  },
+  {
+   "crypto_id": 39916,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 577,
+   "symbol": "CTR",
+   "volume_usd": 4770532.49655428
+  },
+  {
+   "crypto_id": 39377,
+   "exchanges": 19,
+   "markets": 19,
+   "rank": 578,
+   "symbol": "SKR",
+   "volume_usd": 4764262.56287795
+  },
+  {
+   "crypto_id": 36063,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 579,
+   "symbol": "BR",
+   "volume_usd": 4762867.0069435
+  },
+  {
+   "crypto_id": 5964,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 580,
+   "symbol": "TWT",
+   "volume_usd": 4732271.18428864
+  },
+  {
+   "crypto_id": 40820,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 581,
+   "symbol": "JNJ",
+   "volume_usd": 4720264.22105766
+  },
+  {
+   "crypto_id": 42377,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 582,
+   "symbol": "CRML",
+   "volume_usd": 4719582.2844123
+  },
+  {
+   "crypto_id": 12147,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 583,
+   "symbol": "SYN",
+   "volume_usd": 4670194.14629231
+  },
+  {
+   "crypto_id": 40115,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 584,
+   "symbol": "ADBE",
+   "volume_usd": 4655012.59908106
+  },
+  {
+   "crypto_id": 30126,
+   "exchanges": 17,
+   "markets": 17,
+   "rank": 585,
+   "symbol": "MEW",
+   "volume_usd": 4647146.734488361
+  },
+  {
+   "crypto_id": 36277,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 586,
+   "symbol": "BTR",
+   "volume_usd": 4643728.60020576
+  },
+  {
+   "crypto_id": 41997,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 587,
+   "symbol": "BYD",
+   "volume_usd": 4605818.056758551
+  },
+  {
+   "crypto_id": 42370,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 588,
+   "symbol": "OKLO",
+   "volume_usd": 4595929.94864775
+  },
+  {
+   "crypto_id": 37338,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 589,
+   "symbol": "TAC",
+   "volume_usd": 4562927.999027651
+  },
+  {
+   "crypto_id": 39493,
+   "exchanges": 15,
+   "markets": 15,
+   "rank": 590,
+   "symbol": "IWM",
+   "volume_usd": 4547910.79859793
+  },
+  {
+   "crypto_id": 23635,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 591,
+   "symbol": "FORM",
+   "volume_usd": 4547004.25322581
+  },
+  {
+   "crypto_id": 39631,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 592,
+   "symbol": "CSCO",
+   "volume_usd": 4504716.77832593
+  },
+  {
+   "crypto_id": 40108,
+   "exchanges": 16,
+   "markets": 16,
+   "rank": 593,
+   "symbol": "ASTS",
+   "volume_usd": 4454371.2014131
+  },
+  {
+   "crypto_id": 36532,
+   "exchanges": 14,
+   "markets": 14,
+   "rank": 594,
+   "symbol": "B",
+   "volume_usd": 4447353.539346799
+  },
+  {
+   "crypto_id": 42696,
+   "exchanges": 13,
+   "markets": 13,
+   "rank": 595,
+   "symbol": "OXY",
+   "volume_usd": 4437628.130081681
+  },
+  {
+   "crypto_id": 17751,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 596,
+   "symbol": "T",
+   "volume_usd": 4436415.6234149905
+  },
+  {
+   "crypto_id": 40828,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 597,
+   "symbol": "BNC",
+   "volume_usd": 4434421.85113896
+  },
+  {
+   "crypto_id": 8766,
+   "exchanges": 9,
+   "markets": 9,
+   "rank": 598,
+   "symbol": "ALICE",
+   "volume_usd": 4406480.57053475
+  },
+  {
+   "crypto_id": 5034,
+   "exchanges": 11,
+   "markets": 11,
+   "rank": 599,
+   "symbol": "KSM",
+   "volume_usd": 4357451.273785951
+  },
+  {
+   "crypto_id": 27750,
+   "exchanges": 12,
+   "markets": 12,
+   "rank": 600,
+   "symbol": "TOSHI",
+   "volume_usd": 4338920.44719954
   }
  ],
  "assets_received": 1123,
@@ -4807,18 +4807,18 @@
    "futures",
    "perpetual"
   ],
-  "duplicates_skipped": 117,
+  "duplicates_skipped": 140,
   "exchanges_failed": [],
   "exchanges_fetched": 40,
   "exchanges_listed": 60,
-  "fetched_volume_share_pct": 90.44,
-  "markets_counted": 12638,
-  "markets_seen": 15163,
+  "fetched_volume_share_pct": 89.08,
+  "markets_counted": 12628,
+  "markets_seen": 15181,
   "pairs_per_exchange_cap": 1000,
   "skipped": {
-   "base is not a CMC-identified cryptocurrency": 169,
-   "exclusions present": 2098,
-   "outlier_detected": 102,
+   "base is not a CMC-identified cryptocurrency": 171,
+   "exclusions present": 2102,
+   "outlier_detected": 101,
    "stablecoin / leveraged / empty symbol": 39
   }
  },
@@ -4827,7 +4827,7 @@
   "/v5/exchange/derivatives/list",
   "/v5/exchange/derivatives/market-pairs/list/latest"
  ],
- "generated_at": "2027-01-01T03:59:49.890179+00:00",
+ "generated_at": "2027-01-02T03:41:11.327890+00:00",
  "mexc_markets": {
   "0G_USDT": {
    "category": "perpetual",
